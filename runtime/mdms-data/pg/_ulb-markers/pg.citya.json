@@ -1,0 +1,9 @@
+{
+ "tenantId": "pg.citya",
+ "moduleName": "common-masters",
+ "UlbMarker": [
+  {
+   "code": "pg.citya"
+  }
+ ]
+}

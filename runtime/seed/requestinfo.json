@@ -1,0 +1,36 @@
+﻿{
+    "authToken":  "local-test-token",
+    "apiId":  "Rainmaker",
+    "userInfo":  {
+                     "id":  72,
+                     "userName":  "ASSETADMIN",
+                     "name":  "Asset Approver",
+                     "type":  "EMPLOYEE",
+                     "tenantId":  "pg.citya",
+                     "uuid":  "8886ed01-0c24-4d80-858e-ebc9b6660901",
+                     "roles":  [
+                                   {
+                                       "tenantId":  "pg.citya",
+                                       "code":  "ASSET_INITIATOR",
+                                       "name":  "Asset Initiator"
+                                   },
+                                   {
+                                       "tenantId":  "pg.citya",
+                                       "code":  "ASSET_VERIFIER",
+                                       "name":  "Asset Verifier"
+                                   },
+                                   {
+                                       "tenantId":  "pg.citya",
+                                       "code":  "ASSET_APPROVER",
+                                       "name":  "Asset Approver"
+                                   },
+                                   {
+                                       "tenantId":  "pg.citya",
+                                       "code":  "ASSET_ALLOCATOR",
+                                       "name":  "Asset Allocator"
+                                   }
+                               ],
+                     "active":  true
+                 },
+    "msgId":  "1|en_IN"
+}

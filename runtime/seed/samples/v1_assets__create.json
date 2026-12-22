@@ -1,0 +1,110 @@
+{
+    "Asset": {
+        "accountId": "",
+        "tenantId": "pg.citya",
+        "assetBookRefNo": "Refence/2024",
+        "assetName": "Chair for NIUA",
+        "description": "Description Lorem Ipsum data is coming from Lorem ipsum offical site",
+        "assetClassification": "MOVABLE",
+        "assetParentCategory": "IT",
+        "assetCategory": "STORAGE_DEVICES",
+        "assetSubCategory": "HARD_DRIVES_HDDS",
+        "department": "DEPT_5",
+        "assetType": "INFRASTRUCTURE_ASSET",
+        "assetUsage": "DISPOSED",
+        "financialYear": "2024-25",
+        "sourceOfFinance": "MUNICIPAL_FUNDS",
+        "applicationNo": "",
+        "approvalDate": "",
+        "applicationDate": "",
+        "status": "",
+        "modeOfPossessionOrAcquisition": "AST_LEASED",
+        "invoiceDate": 1730419200,
+        "invoiceNumber": "Invoice _nuuuuu33333",
+        "purchaseDate": 1730419200,
+        "purchaseOrderNumber": "2331232213",
+        "warranty": "15_YEAR",
+        "assetAge": "1 MONTH",
+        "location": "28.590213, 77.2257146",
+        "purchaseCost": 222222,
+        "acquisitionCost": 33333,
+        "bookValue": 255555,
+        "action": "",
+        "businessService": "asset-create",
+        "addressDetails": {
+            "city": "City A",
+            "locality": {
+                "code": "JLC414",
+                "area": "Area1"
+            }
+        },
+        "documents": [
+            {
+                "documentType": "OWNER.RECIEPTPHOTO",
+                "fileStoreId": "bd4932e3-d199-48a0-b1a7-db4c5a804551",
+                "documentUid": "bd4932e3-d199-48a0-b1a7-db4c5a804551",
+                "latitude": null,
+                "longitude": null
+            },
+            {
+                "documentType": "OWNER.ASSETPHOTO",
+                "fileStoreId": "2a776858-784a-4673-b32c-bdf20e5d3bc6",
+                "documentUid": "2a776858-784a-4673-b32c-bdf20e5d3bc6",
+                "latitude": null,
+                "longitude": null
+            }
+        ],
+        "workflow": {
+            "action": "INITIATE",
+            "businessService": "asset-create",
+            "moduleName": "asset-services"
+        },
+        "additionalDetails": {
+            "assetParentCategory": "IT",
+            "warranty": {
+                "i18nKey": "15_YEAR",
+                "code": "15_YEAR",
+                "name": "warranty"
+            },
+            "modeOfPossessionOrAcquisition": {
+                "i18nKey": "AST_LEASED",
+                "code": "AST_LEASED",
+                "name": "modeOfPossessionOrAcquisition"
+            },
+            "brand": "Brand ",
+            "manufacturer": "Manufacturer "
+        }
+    },
+    "RequestInfo": {
+        "apiId": "Rainmaker",
+        "authToken": "98902e75-6108-4ca5-b6ac-c2fc42c7816f",
+        "userInfo": {
+            "id": 194,
+            "uuid": "ab5db0ed-b3ae-4fb8-bd93-f9913a0fa5da",
+            "userName": "ASSET_INITIATOR",
+            "name": "Asset Initiator",
+            "mobileNumber": "9999075991",
+            "emailId": null,
+            "locale": null,
+            "type": "EMPLOYEE",
+            "roles": [
+                {
+                    "name": "Asset Initiator Employee",
+                    "code": "ASSET_INITIATOR",
+                    "tenantId": "pg.citya"
+                },
+                {
+                    "name": "Asset Approver",
+                    "code": "ASSET_APPROVER",
+                    "tenantId": "pg.citya"
+                }
+
+            ],
+            "active": true,
+            "tenantId": "pg.citya",
+            "permanentCity": null
+        },
+        "msgId": "1734002475778|en_IN",
+        "plainAccessRequest": {}
+    }
+}

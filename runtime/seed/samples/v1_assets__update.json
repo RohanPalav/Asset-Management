@@ -1,0 +1,115 @@
+{
+    "Asset": {
+        "accountId": "ab5db0ed-b3ae-4fb8-bd93-f9913a0fa5da",
+        "tenantId": "pg.citya",
+        "assetBookRefNo": "HP/20022/Ref_No/2222",
+        "assetName": "Chair for NIUA - UPDATED",
+        "description": "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since UPdate - UPDATED",
+        "assetClassification": "MOVABLE",
+        "assetParentCategory": "FURNITURE",
+        "assetCategory": "HOME_EQUIPMENT",
+        "assetSubCategory": "SITTER",
+        "department": "DEPT_2",
+        "financialYear": "2024-25",
+        "sourceOfFinance": "AMRUT",
+        "applicationNo": "PG-1013-2025-I-001235",
+        "approvalDate": "",
+        "id": "292c3bd8-4060-4efa-9f0d-d1fc81926625",
+        "applicationDate": "",
+        "status": "Employee Action Pending",
+        "action": "",
+        "businessService": "asset-create",
+        "addressDetails": {
+            "addressLine1": null,
+            "addressLine2": null,
+            "buildingName": null,
+            "doorNo": null,
+            "street": null,
+            "pincode": null,
+            "city": "City A",
+            "locality": {
+                "code": "JLC254",
+                "latitude": 0,
+                "longitude": 0
+            }
+        },
+        "documents": [
+            {
+                "documentId": "bd2d05d5-5462-4dde-a096-fed7df2c7b02",
+                "documentType": "OWNER.RECIEPTPHOTO",
+                "fileStoreId": "f0d569d7-8c71-4d6d-81a1-1ec93eb91981",
+                "documentUid": "6c5e4398-8a2f-4489-8459-611fa5ecc42c",
+                "docDetails": null
+            },
+            {
+                "documentId": "e82c5649-0591-44fe-b5f3-363e88e54505",
+                "documentType": "OWNER.ANYSUPPORTINGDOCUMENT",
+                "fileStoreId": "bee8e2cc-5d72-4abc-bc98-18b2e1223c64",
+                "documentUid": "77235dfb-3758-400c-8b00-10a8d711387b",
+                "docDetails": null
+            },
+            {
+                "documentId": "25f96703-2005-4b90-b696-b14601c4407a",
+                "documentType": "OWNER.ASSETPHOTO",
+                "fileStoreId": "769d03cd-4f95-4b86-ab3d-ceec1b741f88",
+                "documentUid": "845e0cc3-0aa2-4d03-b1a0-290726e7da60",
+                "docDetails": null
+            }
+        ],
+        "workflow": {
+            "action": "VERIFY",
+            "businessService": "asset-create",
+            "moduleName": "asset-services"
+        },
+        "additionalDetails": {
+            "key": 1733743796659,
+            "brand": "LG Brand UPdate",
+            "manufacturer": "LG Manufacturer UPdate",
+            "warranty": {
+                "code": "1_YEAR",
+                "name": "warranty",
+                "value": "1 Year",
+                "i18nKey": "1 Year"
+            },
+            "acquisitionProcessionDetails": {}
+        }
+    },
+    "RequestInfo": {
+        "apiId": "Rainmaker",
+        "authToken": "2f302a1f-161a-4d9e-8c02-7fbad9b98f0f",
+        "userInfo": {
+            "id": 194,
+            "uuid": "ab5db0ed-b3ae-4fb8-bd93-f9913a0fa5da",
+            "userName": "ASSET_INITIATOR",
+            "name": "Asset Initiator",
+            "mobileNumber": "9999075991",
+            "emailId": null,
+            "locale": null,
+            "type": "EMPLOYEE",
+            "roles": [
+                {
+                    "name": "Asset Initiator Employee",
+                    "code": "ASSET_INITIATOR",
+                    "tenantId": "pg.citya"
+                },
+                {
+                    "name": "Asset Approver",
+                    "code": "ASSET_APPROVER",
+                    "tenantId": "pg.citya"
+                },
+                {
+                    "name": "Asset Document Verifier",
+                    "code": "ASSET_VERIFIER",
+                    "tenantId": "pg.citya"
+                }
+
+
+            ],
+            "active": true,
+            "tenantId": "pg.citya",
+            "permanentCity": null
+        },
+        "msgId": "1733743900982|en_IN",
+        "plainAccessRequest": {}
+    }
+}

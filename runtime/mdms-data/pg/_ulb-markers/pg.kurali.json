@@ -1,0 +1,9 @@
+{
+ "tenantId": "pg.kurali",
+ "moduleName": "common-masters",
+ "UlbMarker": [
+  {
+   "code": "pg.kurali"
+  }
+ ]
+}

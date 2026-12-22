@@ -1,0 +1,11 @@
+{
+  "roles": [
+    {
+      "code": "ASSET_FIELD_OFFICER",
+      "name": "Asset Field Officer",
+      "copiedFrom": "ASSET_INITIATOR",
+      "createdBy": "ASSETADMIN",
+      "createdAt": "2026-12-21T08:17:19.541Z"
+    }
+  ]
+}

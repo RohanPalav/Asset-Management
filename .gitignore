@@ -1,0 +1,13 @@
+﻿logs/
+tools/
+upyog-src/
+upyog-mdms-data/
+**/node_modules/
+**/target/
+*.jar
+*.jar.original
+*.bak*
+*.pid
+*.out.log
+*.err.log
+upyog-configs/

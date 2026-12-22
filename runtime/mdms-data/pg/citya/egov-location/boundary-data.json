@@ -1,0 +1,1554 @@
+{
+  "tenantId": "pg.citya",
+  "moduleName": "egov-location",
+  "TenantBoundary": [
+    {
+      "hierarchyType": {
+        "code": "REVENUE",
+        "name": "REVENUE"
+      },
+      "boundary": {
+        "id": 1,
+        "boundaryNum": 1,
+        "name": "Vasai",
+        "localname": "Vasai",
+        "longitude": null,
+        "latitude": null,
+        "label": "City",
+        "code": "pg.citya",
+        "children": [
+          {
+            "id": "21842de3-76c0-4ed1-bd82-fb501a854cd5",
+            "boundaryNum": 1,
+            "name": "Vasai West",
+            "localname": "Vasai West",
+            "longitude": null,
+            "latitude": null,
+            "label": "Zone",
+            "code": "VZN1",
+            "children": [
+              {
+                "id": "e5b8e5f2-9758-42b1-9c8e-c1cd47c922a7",
+                "boundaryNum": 1,
+                "name": "Ward A - Vasai Road",
+                "localname": "Ward A - Vasai Road",
+                "longitude": null,
+                "latitude": null,
+                "label": "Block",
+                "code": "VW1",
+                "children": [
+                  {
+                    "id": "2403d5d4-d79b-4c36-b9bf-c0eb25376cd6",
+                    "boundaryNum": 1,
+                    "name": "Vasai Road Station Area",
+                    "localname": "Vasai Road Station Area",
+                    "longitude": null,
+                    "latitude": null,
+                    "label": "Locality",
+                    "code": "VW1L1",
+                    "pincode": [
+                      401202
+                    ],
+                    "area": "Area1",
+                    "children": []
+                  },
+                  {
+                    "id": "60db1678-8419-4fca-b5f7-8ff7b9721eb2",
+                    "boundaryNum": 1,
+                    "name": "Papdy",
+                    "localname": "Papdy",
+                    "longitude": null,
+                    "latitude": null,
+                    "label": "Locality",
+                    "code": "VW1L2",
+                    "pincode": [
+                      401202
+                    ],
+                    "area": "Area1",
+                    "children": []
+                  },
+                  {
+                    "id": "cbb95315-b0b2-4b82-a24e-2032d7737948",
+                    "boundaryNum": 1,
+                    "name": "Ambadi Road",
+                    "localname": "Ambadi Road",
+                    "longitude": null,
+                    "latitude": null,
+                    "label": "Locality",
+                    "code": "VW1L3",
+                    "pincode": [
+                      401202
+                    ],
+                    "area": "Area1",
+                    "children": []
+                  },
+                  {
+                    "id": "7f79ce6d-9477-40a5-88aa-49d3470e6f6b",
+                    "boundaryNum": 1,
+                    "name": "Giriz",
+                    "localname": "Giriz",
+                    "longitude": null,
+                    "latitude": null,
+                    "label": "Locality",
+                    "code": "VW1L4",
+                    "pincode": [
+                      401202
+                    ],
+                    "area": "Area1",
+                    "children": []
+                  },
+                  {
+                    "id": "756f447c-d210-4ddb-9e6e-cf54e080cc0c",
+                    "boundaryNum": 1,
+                    "name": "Evershine City",
+                    "localname": "Evershine City",
+                    "longitude": null,
+                    "latitude": null,
+                    "label": "Locality",
+                    "code": "VW1L5",
+                    "pincode": [
+                      401202
+                    ],
+                    "area": "Area1",
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "id": "cda231d4-1d5c-425f-9d54-cb9d2889e8ec",
+                "boundaryNum": 1,
+                "name": "Ward B - Vasai Gaon",
+                "localname": "Ward B - Vasai Gaon",
+                "longitude": null,
+                "latitude": null,
+                "label": "Block",
+                "code": "VW2",
+                "children": [
+                  {
+                    "id": "f6cdb724-b51e-4064-9bff-f82966ac3c10",
+                    "boundaryNum": 1,
+                    "name": "Vasai Gaon",
+                    "localname": "Vasai Gaon",
+                    "longitude": null,
+                    "latitude": null,
+                    "label": "Locality",
+                    "code": "VW2L1",
+                    "pincode": [
+                      401201
+                    ],
+                    "area": "Area1",
+                    "children": []
+                  },
+                  {
+                    "id": "9df25f0d-72c2-4f63-8214-ef86fdb6edba",
+                    "boundaryNum": 1,
+                    "name": "Vasai Fort Area",
+                    "localname": "Vasai Fort Area",
+                    "longitude": null,
+                    "latitude": null,
+                    "label": "Locality",
+                    "code": "VW2L2",
+                    "pincode": [
+                      401201
+                    ],
+                    "area": "Area1",
+                    "children": []
+                  },
+                  {
+                    "id": "f1919cb2-c7a0-4ff2-9565-194fba61915a",
+                    "boundaryNum": 1,
+                    "name": "Sativali Road",
+                    "localname": "Sativali Road",
+                    "longitude": null,
+                    "latitude": null,
+                    "label": "Locality",
+                    "code": "VW2L3",
+                    "pincode": [
+                      401201
+                    ],
+                    "area": "Area1",
+                    "children": []
+                  },
+                  {
+                    "id": "787dfcfd-14ea-4557-a8b9-95da59599b34",
+                    "boundaryNum": 1,
+                    "name": "Bhuigaon",
+                    "localname": "Bhuigaon",
+                    "longitude": null,
+                    "latitude": null,
+                    "label": "Locality",
+                    "code": "VW2L4",
+                    "pincode": [
+                      401201
+                    ],
+                    "area": "Area1",
+                    "children": []
+                  },
+                  {
+                    "id": "210484eb-cc43-4205-b5f2-7798cf4d9c26",
+                    "boundaryNum": 1,
+                    "name": "Suncity Road",
+                    "localname": "Suncity Road",
+                    "longitude": null,
+                    "latitude": null,
+                    "label": "Locality",
+                    "code": "VW2L5",
+                    "pincode": [
+                      401201
+                    ],
+                    "area": "Area1",
+                    "children": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "bee807ed-e473-42f8-8b7e-3a7902b52bdc",
+            "boundaryNum": 1,
+            "name": "Vasai East",
+            "localname": "Vasai East",
+            "longitude": null,
+            "latitude": null,
+            "label": "Zone",
+            "code": "VZN2",
+            "children": [
+              {
+                "id": "a53cdd37-ccc2-4604-b357-7367c4c142ad",
+                "boundaryNum": 1,
+                "name": "Ward C - Vasai East",
+                "localname": "Ward C - Vasai East",
+                "longitude": null,
+                "latitude": null,
+                "label": "Block",
+                "code": "VE1",
+                "children": [
+                  {
+                    "id": "3c3571bd-7db2-4eb2-aa57-8270f1d61f9c",
+                    "boundaryNum": 1,
+                    "name": "Waliv",
+                    "localname": "Waliv",
+                    "longitude": null,
+                    "latitude": null,
+                    "label": "Locality",
+                    "code": "VE1L1",
+                    "pincode": [
+                      401208
+                    ],
+                    "area": "Area1",
+                    "children": []
+                  },
+                  {
+                    "id": "e61cdf40-9a86-4200-a9e0-290b44ef818c",
+                    "boundaryNum": 1,
+                    "name": "Gokhivare",
+                    "localname": "Gokhivare",
+                    "longitude": null,
+                    "latitude": null,
+                    "label": "Locality",
+                    "code": "VE1L2",
+                    "pincode": [
+                      401208
+                    ],
+                    "area": "Area1",
+                    "children": []
+                  },
+                  {
+                    "id": "521e0f07-ba12-4194-9558-d09a6fd7bfe6",
+                    "boundaryNum": 1,
+                    "name": "Sativali",
+                    "localname": "Sativali",
+                    "longitude": null,
+                    "latitude": null,
+                    "label": "Locality",
+                    "code": "VE1L3",
+                    "pincode": [
+                      401208
+                    ],
+                    "area": "Area1",
+                    "children": []
+                  },
+                  {
+                    "id": "2291fe9e-b714-4f4e-8c32-b154b526ce8c",
+                    "boundaryNum": 1,
+                    "name": "Chulne",
+                    "localname": "Chulne",
+                    "longitude": null,
+                    "latitude": null,
+                    "label": "Locality",
+                    "code": "VE1L4",
+                    "pincode": [
+                      401208
+                    ],
+                    "area": "Area1",
+                    "children": []
+                  },
+                  {
+                    "id": "1c75a5dc-df06-4633-ace5-34f44aad1f5a",
+                    "boundaryNum": 1,
+                    "name": "Kaman",
+                    "localname": "Kaman",
+                    "longitude": null,
+                    "latitude": null,
+                    "label": "Locality",
+                    "code": "VE1L5",
+                    "pincode": [
+                      401208
+                    ],
+                    "area": "Area1",
+                    "children": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "1ee9490a-a859-4c82-a00f-f1bf5e0c9a40",
+            "boundaryNum": 1,
+            "name": "Nalasopara",
+            "localname": "Nalasopara",
+            "longitude": null,
+            "latitude": null,
+            "label": "Zone",
+            "code": "VZN3",
+            "children": [
+              {
+                "id": "992353ad-434d-454d-abe4-40ec45b2c81f",
+                "boundaryNum": 1,
+                "name": "Ward D - Nalasopara West",
+                "localname": "Ward D - Nalasopara West",
+                "longitude": null,
+                "latitude": null,
+                "label": "Block",
+                "code": "NS1",
+                "children": [
+                  {
+                    "id": "db793127-7265-44e7-ba34-13c70f58966a",
+                    "boundaryNum": 1,
+                    "name": "Nalasopara Station Road",
+                    "localname": "Nalasopara Station Road",
+                    "longitude": null,
+                    "latitude": null,
+                    "label": "Locality",
+                    "code": "NS1L1",
+                    "pincode": [
+                      401203
+                    ],
+                    "area": "Area1",
+                    "children": []
+                  },
+                  {
+                    "id": "014c7b2c-cca6-428b-a126-986cc0a86b2e",
+                    "boundaryNum": 1,
+                    "name": "Achole",
+                    "localname": "Achole",
+                    "longitude": null,
+                    "latitude": null,
+                    "label": "Locality",
+                    "code": "NS1L2",
+                    "pincode": [
+                      401203
+                    ],
+                    "area": "Area1",
+                    "children": []
+                  },
+                  {
+                    "id": "90ed9416-9c87-4675-b659-c4d74bc993b8",
+                    "boundaryNum": 1,
+                    "name": "Tulinj",
+                    "localname": "Tulinj",
+                    "longitude": null,
+                    "latitude": null,
+                    "label": "Locality",
+                    "code": "NS1L3",
+                    "pincode": [
+                      401203
+                    ],
+                    "area": "Area1",
+                    "children": []
+                  },
+                  {
+                    "id": "03ff613f-2919-497b-a694-54032e9747c4",
+                    "boundaryNum": 1,
+                    "name": "Pelhar",
+                    "localname": "Pelhar",
+                    "longitude": null,
+                    "latitude": null,
+                    "label": "Locality",
+                    "code": "NS1L4",
+                    "pincode": [
+                      401203
+                    ],
+                    "area": "Area1",
+                    "children": []
+                  },
+                  {
+                    "id": "b4d55692-1b8a-4552-a468-cf6990d0f2b3",
+                    "boundaryNum": 1,
+                    "name": "Sopara Gaon",
+                    "localname": "Sopara Gaon",
+                    "longitude": null,
+                    "latitude": null,
+                    "label": "Locality",
+                    "code": "NS1L5",
+                    "pincode": [
+                      401203
+                    ],
+                    "area": "Area1",
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "id": "d56089e4-ccd0-43a6-a129-6faad899beb2",
+                "boundaryNum": 1,
+                "name": "Ward E - Nalasopara East",
+                "localname": "Ward E - Nalasopara East",
+                "longitude": null,
+                "latitude": null,
+                "label": "Block",
+                "code": "NS2",
+                "children": [
+                  {
+                    "id": "e2b1f965-97fd-45e3-ad63-1fd8d0b0110a",
+                    "boundaryNum": 1,
+                    "name": "Nalasopara East Market",
+                    "localname": "Nalasopara East Market",
+                    "longitude": null,
+                    "latitude": null,
+                    "label": "Locality",
+                    "code": "NS2L1",
+                    "pincode": [
+                      401209
+                    ],
+                    "area": "Area1",
+                    "children": []
+                  },
+                  {
+                    "id": "3f257472-ba35-4c52-b63a-1eab2a9afd62",
+                    "boundaryNum": 1,
+                    "name": "Morya Nagar",
+                    "localname": "Morya Nagar",
+                    "longitude": null,
+                    "latitude": null,
+                    "label": "Locality",
+                    "code": "NS2L2",
+                    "pincode": [
+                      401209
+                    ],
+                    "area": "Area1",
+                    "children": []
+                  },
+                  {
+                    "id": "b4c91907-2e64-4314-9448-60e336d4772b",
+                    "boundaryNum": 1,
+                    "name": "Santosh Bhuvan",
+                    "localname": "Santosh Bhuvan",
+                    "longitude": null,
+                    "latitude": null,
+                    "label": "Locality",
+                    "code": "NS2L3",
+                    "pincode": [
+                      401209
+                    ],
+                    "area": "Area1",
+                    "children": []
+                  },
+                  {
+                    "id": "1e04731b-bea0-4d18-8ecf-a1ae4cf21330",
+                    "boundaryNum": 1,
+                    "name": "Dhaniv Baug",
+                    "localname": "Dhaniv Baug",
+                    "longitude": null,
+                    "latitude": null,
+                    "label": "Locality",
+                    "code": "NS2L4",
+                    "pincode": [
+                      401209
+                    ],
+                    "area": "Area1",
+                    "children": []
+                  },
+                  {
+                    "id": "8cf457ee-ef04-444d-a6ad-4697ce363e0d",
+                    "boundaryNum": 1,
+                    "name": "Sai Nagar",
+                    "localname": "Sai Nagar",
+                    "longitude": null,
+                    "latitude": null,
+                    "label": "Locality",
+                    "code": "NS2L5",
+                    "pincode": [
+                      401209
+                    ],
+                    "area": "Area1",
+                    "children": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "5c93cbda-f430-4b45-990a-bd9247d8ab83",
+            "boundaryNum": 1,
+            "name": "Virar",
+            "localname": "Virar",
+            "longitude": null,
+            "latitude": null,
+            "label": "Zone",
+            "code": "VZN4",
+            "children": [
+              {
+                "id": "35821624-8a51-4dd0-bdd9-c514ac22287a",
+                "boundaryNum": 1,
+                "name": "Ward F - Virar West",
+                "localname": "Ward F - Virar West",
+                "longitude": null,
+                "latitude": null,
+                "label": "Block",
+                "code": "VR1",
+                "children": [
+                  {
+                    "id": "e7bdbc1f-0d30-4cd2-84fa-2d12cd038eca",
+                    "boundaryNum": 1,
+                    "name": "Virar Station Road",
+                    "localname": "Virar Station Road",
+                    "longitude": null,
+                    "latitude": null,
+                    "label": "Locality",
+                    "code": "VR1L1",
+                    "pincode": [
+                      401303
+                    ],
+                    "area": "Area1",
+                    "children": []
+                  },
+                  {
+                    "id": "46960b2d-bbcd-4950-aefb-4318803d678a",
+                    "boundaryNum": 1,
+                    "name": "Global City",
+                    "localname": "Global City",
+                    "longitude": null,
+                    "latitude": null,
+                    "label": "Locality",
+                    "code": "VR1L2",
+                    "pincode": [
+                      401303
+                    ],
+                    "area": "Area1",
+                    "children": []
+                  },
+                  {
+                    "id": "5261d4ea-f146-4b03-952b-0167d75c1fda",
+                    "boundaryNum": 1,
+                    "name": "Agashi",
+                    "localname": "Agashi",
+                    "longitude": null,
+                    "latitude": null,
+                    "label": "Locality",
+                    "code": "VR1L3",
+                    "pincode": [
+                      401303
+                    ],
+                    "area": "Area1",
+                    "children": []
+                  },
+                  {
+                    "id": "c5ffc84f-8c3e-4355-8937-89d3dc48d679",
+                    "boundaryNum": 1,
+                    "name": "Bolinj",
+                    "localname": "Bolinj",
+                    "longitude": null,
+                    "latitude": null,
+                    "label": "Locality",
+                    "code": "VR1L4",
+                    "pincode": [
+                      401303
+                    ],
+                    "area": "Area1",
+                    "children": []
+                  },
+                  {
+                    "id": "7cffb663-b6f4-4b23-94a5-4e6814b07dc0",
+                    "boundaryNum": 1,
+                    "name": "Arnala Road",
+                    "localname": "Arnala Road",
+                    "longitude": null,
+                    "latitude": null,
+                    "label": "Locality",
+                    "code": "VR1L5",
+                    "pincode": [
+                      401303
+                    ],
+                    "area": "Area1",
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "id": "1119eb48-5f10-45a3-b23c-f61983710ec6",
+                "boundaryNum": 1,
+                "name": "Ward G - Virar East",
+                "localname": "Ward G - Virar East",
+                "longitude": null,
+                "latitude": null,
+                "label": "Block",
+                "code": "VR2",
+                "children": [
+                  {
+                    "id": "452a6b35-4a26-436c-9a8a-4c9d2cb81cad",
+                    "boundaryNum": 1,
+                    "name": "Virar East Market",
+                    "localname": "Virar East Market",
+                    "longitude": null,
+                    "latitude": null,
+                    "label": "Locality",
+                    "code": "VR2L1",
+                    "pincode": [
+                      401305
+                    ],
+                    "area": "Area1",
+                    "children": []
+                  },
+                  {
+                    "id": "9e224aca-3744-494d-9faa-24d1cfa42e8a",
+                    "boundaryNum": 1,
+                    "name": "Viva College Road",
+                    "localname": "Viva College Road",
+                    "longitude": null,
+                    "latitude": null,
+                    "label": "Locality",
+                    "code": "VR2L2",
+                    "pincode": [
+                      401305
+                    ],
+                    "area": "Area1",
+                    "children": []
+                  },
+                  {
+                    "id": "359399db-f9fd-4eac-84dc-15edc0088a80",
+                    "boundaryNum": 1,
+                    "name": "Narangi",
+                    "localname": "Narangi",
+                    "longitude": null,
+                    "latitude": null,
+                    "label": "Locality",
+                    "code": "VR2L3",
+                    "pincode": [
+                      401305
+                    ],
+                    "area": "Area1",
+                    "children": []
+                  },
+                  {
+                    "id": "ec0961ef-025b-47df-89e5-4d279651e97a",
+                    "boundaryNum": 1,
+                    "name": "Phoolpada",
+                    "localname": "Phoolpada",
+                    "longitude": null,
+                    "latitude": null,
+                    "label": "Locality",
+                    "code": "VR2L4",
+                    "pincode": [
+                      401305
+                    ],
+                    "area": "Area1",
+                    "children": []
+                  },
+                  {
+                    "id": "f74aa08d-c893-42e5-b4a0-327181395ac5",
+                    "boundaryNum": 1,
+                    "name": "Manvelpada",
+                    "localname": "Manvelpada",
+                    "longitude": null,
+                    "latitude": null,
+                    "label": "Locality",
+                    "code": "VR2L5",
+                    "pincode": [
+                      401305
+                    ],
+                    "area": "Area1",
+                    "children": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "b027df51-2194-4adb-81cc-f7893eb666bb",
+            "boundaryNum": 1,
+            "name": "Naigaon",
+            "localname": "Naigaon",
+            "longitude": null,
+            "latitude": null,
+            "label": "Zone",
+            "code": "VZN5",
+            "children": [
+              {
+                "id": "a5f8521f-8f94-4fe8-a97b-0d936d150727",
+                "boundaryNum": 1,
+                "name": "Ward H - Naigaon",
+                "localname": "Ward H - Naigaon",
+                "longitude": null,
+                "latitude": null,
+                "label": "Block",
+                "code": "NG1",
+                "children": [
+                  {
+                    "id": "42cde11e-b16d-48a1-bf1e-7b7f9cdd9322",
+                    "boundaryNum": 1,
+                    "name": "Naigaon East",
+                    "localname": "Naigaon East",
+                    "longitude": null,
+                    "latitude": null,
+                    "label": "Locality",
+                    "code": "NG1L1",
+                    "pincode": [
+                      401207
+                    ],
+                    "area": "Area1",
+                    "children": []
+                  },
+                  {
+                    "id": "c06381e1-444b-4001-ba59-0eb45f0c9f4a",
+                    "boundaryNum": 1,
+                    "name": "Naigaon West",
+                    "localname": "Naigaon West",
+                    "longitude": null,
+                    "latitude": null,
+                    "label": "Locality",
+                    "code": "NG1L2",
+                    "pincode": [
+                      401207
+                    ],
+                    "area": "Area1",
+                    "children": []
+                  },
+                  {
+                    "id": "14af3c7a-f477-4679-94bf-ed5bdd4d5e13",
+                    "boundaryNum": 1,
+                    "name": "Juchandra",
+                    "localname": "Juchandra",
+                    "longitude": null,
+                    "latitude": null,
+                    "label": "Locality",
+                    "code": "NG1L3",
+                    "pincode": [
+                      401207
+                    ],
+                    "area": "Area1",
+                    "children": []
+                  },
+                  {
+                    "id": "fb836316-4e90-4e49-ac9a-a35e3056187b",
+                    "boundaryNum": 1,
+                    "name": "Kaman Road",
+                    "localname": "Kaman Road",
+                    "longitude": null,
+                    "latitude": null,
+                    "label": "Locality",
+                    "code": "NG1L4",
+                    "pincode": [
+                      401207
+                    ],
+                    "area": "Area1",
+                    "children": []
+                  },
+                  {
+                    "id": "7e62ba67-7f0e-457e-a777-1ae138407450",
+                    "boundaryNum": 1,
+                    "name": "Bhayander Pada",
+                    "localname": "Bhayander Pada",
+                    "longitude": null,
+                    "latitude": null,
+                    "label": "Locality",
+                    "code": "NG1L5",
+                    "pincode": [
+                      401207
+                    ],
+                    "area": "Area1",
+                    "children": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "hierarchyType": {
+        "code": "ADMIN",
+        "name": "ADMIN"
+      },
+      "boundary": {
+        "id": 1,
+        "boundaryNum": 1,
+        "name": "Vasai",
+        "localname": "Vasai",
+        "longitude": null,
+        "latitude": null,
+        "label": "City",
+        "code": "pg.citya",
+        "children": [
+          {
+            "id": "bec9bb72-bbfb-40d6-931d-2f56790689c0",
+            "boundaryNum": 1,
+            "name": "Vasai West",
+            "localname": "Vasai West",
+            "longitude": null,
+            "latitude": null,
+            "label": "Zone",
+            "code": "VZN1",
+            "children": [
+              {
+                "id": "42814a47-a1ea-49a9-857c-94af83bd6928",
+                "boundaryNum": 1,
+                "name": "Ward A - Vasai Road",
+                "localname": "Ward A - Vasai Road",
+                "longitude": null,
+                "latitude": null,
+                "label": "Block",
+                "code": "VW1",
+                "children": [
+                  {
+                    "id": "fdac12c3-ec95-4a85-8cde-3bdde81c6fa8",
+                    "boundaryNum": 1,
+                    "name": "Vasai Road Station Area",
+                    "localname": "Vasai Road Station Area",
+                    "longitude": null,
+                    "latitude": null,
+                    "label": "Locality",
+                    "code": "VW1L1",
+                    "pincode": [
+                      401202
+                    ],
+                    "area": "",
+                    "children": []
+                  },
+                  {
+                    "id": "b6e6eb08-b4f7-48db-9276-2fb29abbb408",
+                    "boundaryNum": 1,
+                    "name": "Papdy",
+                    "localname": "Papdy",
+                    "longitude": null,
+                    "latitude": null,
+                    "label": "Locality",
+                    "code": "VW1L2",
+                    "pincode": [
+                      401202
+                    ],
+                    "area": "",
+                    "children": []
+                  },
+                  {
+                    "id": "a5fae3f5-3327-4147-9525-dd55dc6e0b85",
+                    "boundaryNum": 1,
+                    "name": "Ambadi Road",
+                    "localname": "Ambadi Road",
+                    "longitude": null,
+                    "latitude": null,
+                    "label": "Locality",
+                    "code": "VW1L3",
+                    "pincode": [
+                      401202
+                    ],
+                    "area": "",
+                    "children": []
+                  },
+                  {
+                    "id": "a8164616-8181-4067-b70c-5136fdd8fd7e",
+                    "boundaryNum": 1,
+                    "name": "Giriz",
+                    "localname": "Giriz",
+                    "longitude": null,
+                    "latitude": null,
+                    "label": "Locality",
+                    "code": "VW1L4",
+                    "pincode": [
+                      401202
+                    ],
+                    "area": "",
+                    "children": []
+                  },
+                  {
+                    "id": "430a697f-2910-4824-bad1-30bdeb8c371b",
+                    "boundaryNum": 1,
+                    "name": "Evershine City",
+                    "localname": "Evershine City",
+                    "longitude": null,
+                    "latitude": null,
+                    "label": "Locality",
+                    "code": "VW1L5",
+                    "pincode": [
+                      401202
+                    ],
+                    "area": "",
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "id": "6ca4ac26-3a73-4271-8faa-705641cb16f8",
+                "boundaryNum": 1,
+                "name": "Ward B - Vasai Gaon",
+                "localname": "Ward B - Vasai Gaon",
+                "longitude": null,
+                "latitude": null,
+                "label": "Block",
+                "code": "VW2",
+                "children": [
+                  {
+                    "id": "16a70739-9147-4542-9e83-de68a7ac40af",
+                    "boundaryNum": 1,
+                    "name": "Vasai Gaon",
+                    "localname": "Vasai Gaon",
+                    "longitude": null,
+                    "latitude": null,
+                    "label": "Locality",
+                    "code": "VW2L1",
+                    "pincode": [
+                      401201
+                    ],
+                    "area": "",
+                    "children": []
+                  },
+                  {
+                    "id": "9e914dc3-4fed-4d87-8d2b-b536e2946808",
+                    "boundaryNum": 1,
+                    "name": "Vasai Fort Area",
+                    "localname": "Vasai Fort Area",
+                    "longitude": null,
+                    "latitude": null,
+                    "label": "Locality",
+                    "code": "VW2L2",
+                    "pincode": [
+                      401201
+                    ],
+                    "area": "",
+                    "children": []
+                  },
+                  {
+                    "id": "4aeeda8b-9a9b-489b-87b4-458de1135f9c",
+                    "boundaryNum": 1,
+                    "name": "Sativali Road",
+                    "localname": "Sativali Road",
+                    "longitude": null,
+                    "latitude": null,
+                    "label": "Locality",
+                    "code": "VW2L3",
+                    "pincode": [
+                      401201
+                    ],
+                    "area": "",
+                    "children": []
+                  },
+                  {
+                    "id": "20bd621e-c695-4fb1-bece-f7399377ef44",
+                    "boundaryNum": 1,
+                    "name": "Bhuigaon",
+                    "localname": "Bhuigaon",
+                    "longitude": null,
+                    "latitude": null,
+                    "label": "Locality",
+                    "code": "VW2L4",
+                    "pincode": [
+                      401201
+                    ],
+                    "area": "",
+                    "children": []
+                  },
+                  {
+                    "id": "9c486940-990d-4f93-9ad2-459099f95dfc",
+                    "boundaryNum": 1,
+                    "name": "Suncity Road",
+                    "localname": "Suncity Road",
+                    "longitude": null,
+                    "latitude": null,
+                    "label": "Locality",
+                    "code": "VW2L5",
+                    "pincode": [
+                      401201
+                    ],
+                    "area": "",
+                    "children": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "15343845-ecf9-4b3e-b565-22c023e6c2ed",
+            "boundaryNum": 1,
+            "name": "Vasai East",
+            "localname": "Vasai East",
+            "longitude": null,
+            "latitude": null,
+            "label": "Zone",
+            "code": "VZN2",
+            "children": [
+              {
+                "id": "b733e113-8dfc-4de9-a12d-be2c26ac2dc3",
+                "boundaryNum": 1,
+                "name": "Ward C - Vasai East",
+                "localname": "Ward C - Vasai East",
+                "longitude": null,
+                "latitude": null,
+                "label": "Block",
+                "code": "VE1",
+                "children": [
+                  {
+                    "id": "f01287be-2620-408b-ba71-96b971dd8ef6",
+                    "boundaryNum": 1,
+                    "name": "Waliv",
+                    "localname": "Waliv",
+                    "longitude": null,
+                    "latitude": null,
+                    "label": "Locality",
+                    "code": "VE1L1",
+                    "pincode": [
+                      401208
+                    ],
+                    "area": "",
+                    "children": []
+                  },
+                  {
+                    "id": "5b6e89a2-2de2-4bfc-a275-6fb842188a20",
+                    "boundaryNum": 1,
+                    "name": "Gokhivare",
+                    "localname": "Gokhivare",
+                    "longitude": null,
+                    "latitude": null,
+                    "label": "Locality",
+                    "code": "VE1L2",
+                    "pincode": [
+                      401208
+                    ],
+                    "area": "",
+                    "children": []
+                  },
+                  {
+                    "id": "5ced8b25-55a8-4f4e-a7e1-346b11172881",
+                    "boundaryNum": 1,
+                    "name": "Sativali",
+                    "localname": "Sativali",
+                    "longitude": null,
+                    "latitude": null,
+                    "label": "Locality",
+                    "code": "VE1L3",
+                    "pincode": [
+                      401208
+                    ],
+                    "area": "",
+                    "children": []
+                  },
+                  {
+                    "id": "480e07be-99a4-4bc9-bf32-5c9c924403e1",
+                    "boundaryNum": 1,
+                    "name": "Chulne",
+                    "localname": "Chulne",
+                    "longitude": null,
+                    "latitude": null,
+                    "label": "Locality",
+                    "code": "VE1L4",
+                    "pincode": [
+                      401208
+                    ],
+                    "area": "",
+                    "children": []
+                  },
+                  {
+                    "id": "318d5be2-5ac3-4098-8f35-fd57d961cedc",
+                    "boundaryNum": 1,
+                    "name": "Kaman",
+                    "localname": "Kaman",
+                    "longitude": null,
+                    "latitude": null,
+                    "label": "Locality",
+                    "code": "VE1L5",
+                    "pincode": [
+                      401208
+                    ],
+                    "area": "",
+                    "children": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "e4bfc27f-f9e2-4d47-b51f-2427a4215a94",
+            "boundaryNum": 1,
+            "name": "Nalasopara",
+            "localname": "Nalasopara",
+            "longitude": null,
+            "latitude": null,
+            "label": "Zone",
+            "code": "VZN3",
+            "children": [
+              {
+                "id": "34555e07-9e64-433b-a50b-c6538354aab5",
+                "boundaryNum": 1,
+                "name": "Ward D - Nalasopara West",
+                "localname": "Ward D - Nalasopara West",
+                "longitude": null,
+                "latitude": null,
+                "label": "Block",
+                "code": "NS1",
+                "children": [
+                  {
+                    "id": "9e9e1484-6a03-488f-a1b1-ae8942dc6754",
+                    "boundaryNum": 1,
+                    "name": "Nalasopara Station Road",
+                    "localname": "Nalasopara Station Road",
+                    "longitude": null,
+                    "latitude": null,
+                    "label": "Locality",
+                    "code": "NS1L1",
+                    "pincode": [
+                      401203
+                    ],
+                    "area": "",
+                    "children": []
+                  },
+                  {
+                    "id": "b2f03ba9-05f5-4857-afa0-be2d630c701b",
+                    "boundaryNum": 1,
+                    "name": "Achole",
+                    "localname": "Achole",
+                    "longitude": null,
+                    "latitude": null,
+                    "label": "Locality",
+                    "code": "NS1L2",
+                    "pincode": [
+                      401203
+                    ],
+                    "area": "",
+                    "children": []
+                  },
+                  {
+                    "id": "7fc1f702-6358-4ab7-8a9d-e99dad323e5d",
+                    "boundaryNum": 1,
+                    "name": "Tulinj",
+                    "localname": "Tulinj",
+                    "longitude": null,
+                    "latitude": null,
+                    "label": "Locality",
+                    "code": "NS1L3",
+                    "pincode": [
+                      401203
+                    ],
+                    "area": "",
+                    "children": []
+                  },
+                  {
+                    "id": "11449142-4dec-4d19-98ce-de8712457503",
+                    "boundaryNum": 1,
+                    "name": "Pelhar",
+                    "localname": "Pelhar",
+                    "longitude": null,
+                    "latitude": null,
+                    "label": "Locality",
+                    "code": "NS1L4",
+                    "pincode": [
+                      401203
+                    ],
+                    "area": "",
+                    "children": []
+                  },
+                  {
+                    "id": "580c38ef-1038-488b-8bfb-68b461ea305f",
+                    "boundaryNum": 1,
+                    "name": "Sopara Gaon",
+                    "localname": "Sopara Gaon",
+                    "longitude": null,
+                    "latitude": null,
+                    "label": "Locality",
+                    "code": "NS1L5",
+                    "pincode": [
+                      401203
+                    ],
+                    "area": "",
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "id": "8662236d-3e97-4b7c-b287-54a5a638a78e",
+                "boundaryNum": 1,
+                "name": "Ward E - Nalasopara East",
+                "localname": "Ward E - Nalasopara East",
+                "longitude": null,
+                "latitude": null,
+                "label": "Block",
+                "code": "NS2",
+                "children": [
+                  {
+                    "id": "4c5233d0-b1f4-4309-8567-707966629ff3",
+                    "boundaryNum": 1,
+                    "name": "Nalasopara East Market",
+                    "localname": "Nalasopara East Market",
+                    "longitude": null,
+                    "latitude": null,
+                    "label": "Locality",
+                    "code": "NS2L1",
+                    "pincode": [
+                      401209
+                    ],
+                    "area": "",
+                    "children": []
+                  },
+                  {
+                    "id": "316b765c-a04f-40f0-9a3d-123c817db379",
+                    "boundaryNum": 1,
+                    "name": "Morya Nagar",
+                    "localname": "Morya Nagar",
+                    "longitude": null,
+                    "latitude": null,
+                    "label": "Locality",
+                    "code": "NS2L2",
+                    "pincode": [
+                      401209
+                    ],
+                    "area": "",
+                    "children": []
+                  },
+                  {
+                    "id": "17af6ef0-af70-47cc-8f72-0d83af461a7e",
+                    "boundaryNum": 1,
+                    "name": "Santosh Bhuvan",
+                    "localname": "Santosh Bhuvan",
+                    "longitude": null,
+                    "latitude": null,
+                    "label": "Locality",
+                    "code": "NS2L3",
+                    "pincode": [
+                      401209
+                    ],
+                    "area": "",
+                    "children": []
+                  },
+                  {
+                    "id": "d068d5c6-16b8-4179-ac85-2ee345ccc14e",
+                    "boundaryNum": 1,
+                    "name": "Dhaniv Baug",
+                    "localname": "Dhaniv Baug",
+                    "longitude": null,
+                    "latitude": null,
+                    "label": "Locality",
+                    "code": "NS2L4",
+                    "pincode": [
+                      401209
+                    ],
+                    "area": "",
+                    "children": []
+                  },
+                  {
+                    "id": "52f7192d-5b98-47eb-a4ef-b114ab17ec26",
+                    "boundaryNum": 1,
+                    "name": "Sai Nagar",
+                    "localname": "Sai Nagar",
+                    "longitude": null,
+                    "latitude": null,
+                    "label": "Locality",
+                    "code": "NS2L5",
+                    "pincode": [
+                      401209
+                    ],
+                    "area": "",
+                    "children": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "1d07fdc0-5610-4cbd-960f-8838c8efa5b1",
+            "boundaryNum": 1,
+            "name": "Virar",
+            "localname": "Virar",
+            "longitude": null,
+            "latitude": null,
+            "label": "Zone",
+            "code": "VZN4",
+            "children": [
+              {
+                "id": "07cd41bf-5f60-4699-8270-8e79909ecb78",
+                "boundaryNum": 1,
+                "name": "Ward F - Virar West",
+                "localname": "Ward F - Virar West",
+                "longitude": null,
+                "latitude": null,
+                "label": "Block",
+                "code": "VR1",
+                "children": [
+                  {
+                    "id": "10c51f0d-7dcb-4046-988b-1d330ce5c147",
+                    "boundaryNum": 1,
+                    "name": "Virar Station Road",
+                    "localname": "Virar Station Road",
+                    "longitude": null,
+                    "latitude": null,
+                    "label": "Locality",
+                    "code": "VR1L1",
+                    "pincode": [
+                      401303
+                    ],
+                    "area": "",
+                    "children": []
+                  },
+                  {
+                    "id": "25175d8d-c457-4e51-b8d5-da64656ca655",
+                    "boundaryNum": 1,
+                    "name": "Global City",
+                    "localname": "Global City",
+                    "longitude": null,
+                    "latitude": null,
+                    "label": "Locality",
+                    "code": "VR1L2",
+                    "pincode": [
+                      401303
+                    ],
+                    "area": "",
+                    "children": []
+                  },
+                  {
+                    "id": "833fccd1-8a69-4039-bb56-790f6e2deb59",
+                    "boundaryNum": 1,
+                    "name": "Agashi",
+                    "localname": "Agashi",
+                    "longitude": null,
+                    "latitude": null,
+                    "label": "Locality",
+                    "code": "VR1L3",
+                    "pincode": [
+                      401303
+                    ],
+                    "area": "",
+                    "children": []
+                  },
+                  {
+                    "id": "773966e7-fe88-4869-a71d-0ad109b9a057",
+                    "boundaryNum": 1,
+                    "name": "Bolinj",
+                    "localname": "Bolinj",
+                    "longitude": null,
+                    "latitude": null,
+                    "label": "Locality",
+                    "code": "VR1L4",
+                    "pincode": [
+                      401303
+                    ],
+                    "area": "",
+                    "children": []
+                  },
+                  {
+                    "id": "7879c9ba-7495-48a4-98e6-fd46f4288c3d",
+                    "boundaryNum": 1,
+                    "name": "Arnala Road",
+                    "localname": "Arnala Road",
+                    "longitude": null,
+                    "latitude": null,
+                    "label": "Locality",
+                    "code": "VR1L5",
+                    "pincode": [
+                      401303
+                    ],
+                    "area": "",
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "id": "8e7c0aab-a2c8-46d4-b685-fe53517f870c",
+                "boundaryNum": 1,
+                "name": "Ward G - Virar East",
+                "localname": "Ward G - Virar East",
+                "longitude": null,
+                "latitude": null,
+                "label": "Block",
+                "code": "VR2",
+                "children": [
+                  {
+                    "id": "b57488a9-40c5-44e1-b3aa-f4228c6adb61",
+                    "boundaryNum": 1,
+                    "name": "Virar East Market",
+                    "localname": "Virar East Market",
+                    "longitude": null,
+                    "latitude": null,
+                    "label": "Locality",
+                    "code": "VR2L1",
+                    "pincode": [
+                      401305
+                    ],
+                    "area": "",
+                    "children": []
+                  },
+                  {
+                    "id": "e4740408-d662-4eb5-8307-4e5c88e50c1f",
+                    "boundaryNum": 1,
+                    "name": "Viva College Road",
+                    "localname": "Viva College Road",
+                    "longitude": null,
+                    "latitude": null,
+                    "label": "Locality",
+                    "code": "VR2L2",
+                    "pincode": [
+                      401305
+                    ],
+                    "area": "",
+                    "children": []
+                  },
+                  {
+                    "id": "bed93f38-d68a-442e-ba43-1bbc68239b22",
+                    "boundaryNum": 1,
+                    "name": "Narangi",
+                    "localname": "Narangi",
+                    "longitude": null,
+                    "latitude": null,
+                    "label": "Locality",
+                    "code": "VR2L3",
+                    "pincode": [
+                      401305
+                    ],
+                    "area": "",
+                    "children": []
+                  },
+                  {
+                    "id": "1a887a98-0b88-40d3-802d-ffce2eb26f8c",
+                    "boundaryNum": 1,
+                    "name": "Phoolpada",
+                    "localname": "Phoolpada",
+                    "longitude": null,
+                    "latitude": null,
+                    "label": "Locality",
+                    "code": "VR2L4",
+                    "pincode": [
+                      401305
+                    ],
+                    "area": "",
+                    "children": []
+                  },
+                  {
+                    "id": "750ca319-6690-4290-b2f4-2f0a5c4a24f8",
+                    "boundaryNum": 1,
+                    "name": "Manvelpada",
+                    "localname": "Manvelpada",
+                    "longitude": null,
+                    "latitude": null,
+                    "label": "Locality",
+                    "code": "VR2L5",
+                    "pincode": [
+                      401305
+                    ],
+                    "area": "",
+                    "children": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "1381d471-c3a9-4a60-9019-c9af1486f868",
+            "boundaryNum": 1,
+            "name": "Naigaon",
+            "localname": "Naigaon",
+            "longitude": null,
+            "latitude": null,
+            "label": "Zone",
+            "code": "VZN5",
+            "children": [
+              {
+                "id": "5924c139-23aa-42b1-ae30-b2c8848957b7",
+                "boundaryNum": 1,
+                "name": "Ward H - Naigaon",
+                "localname": "Ward H - Naigaon",
+                "longitude": null,
+                "latitude": null,
+                "label": "Block",
+                "code": "NG1",
+                "children": [
+                  {
+                    "id": "212d3008-d26a-4f59-82a3-61d9a5082f53",
+                    "boundaryNum": 1,
+                    "name": "Naigaon East",
+                    "localname": "Naigaon East",
+                    "longitude": null,
+                    "latitude": null,
+                    "label": "Locality",
+                    "code": "NG1L1",
+                    "pincode": [
+                      401207
+                    ],
+                    "area": "",
+                    "children": []
+                  },
+                  {
+                    "id": "1a97e9e1-9d45-428c-a55f-ff99eba1881c",
+                    "boundaryNum": 1,
+                    "name": "Naigaon West",
+                    "localname": "Naigaon West",
+                    "longitude": null,
+                    "latitude": null,
+                    "label": "Locality",
+                    "code": "NG1L2",
+                    "pincode": [
+                      401207
+                    ],
+                    "area": "",
+                    "children": []
+                  },
+                  {
+                    "id": "d97133c7-d97a-485d-83fc-eb301a3d8330",
+                    "boundaryNum": 1,
+                    "name": "Juchandra",
+                    "localname": "Juchandra",
+                    "longitude": null,
+                    "latitude": null,
+                    "label": "Locality",
+                    "code": "NG1L3",
+                    "pincode": [
+                      401207
+                    ],
+                    "area": "",
+                    "children": []
+                  },
+                  {
+                    "id": "2e56d5ae-83ad-4702-82a7-e22b0c33201d",
+                    "boundaryNum": 1,
+                    "name": "Kaman Road",
+                    "localname": "Kaman Road",
+                    "longitude": null,
+                    "latitude": null,
+                    "label": "Locality",
+                    "code": "NG1L4",
+                    "pincode": [
+                      401207
+                    ],
+                    "area": "",
+                    "children": []
+                  },
+                  {
+                    "id": "ce2b0442-50d5-4fb7-8df0-cd77d63d0274",
+                    "boundaryNum": 1,
+                    "name": "Bhayander Pada",
+                    "localname": "Bhayander Pada",
+                    "longitude": null,
+                    "latitude": null,
+                    "label": "Locality",
+                    "code": "NG1L5",
+                    "pincode": [
+                      401207
+                    ],
+                    "area": "",
+                    "children": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

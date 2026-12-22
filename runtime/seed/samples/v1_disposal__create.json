@@ -1,0 +1,68 @@
+{
+    "AssetDisposal": {
+        "disposalId": "",
+        "assetId": "292c3bd8-4060-4efa-9f0d-d1fc81926625",
+        "tenantId": "pg.citya",
+        "lifeOfAsset": "5",
+        "isAssetDisposedInFacility": true,
+        "currentAgeOfAsset": 2,
+        "disposalDate": 1756924200000,
+        "reasonForDisposal": "Others",
+        "amountReceived": 500,
+        "purchaserName": "",
+        "paymentMode": "",
+        "comments": "for assest",
+        "glCode": "111111",
+        "assetDisposalStatus": "DISPOSED",
+        "additionalDetails": {
+            "approvalNumber": "APPROVAL-2020",
+            "disposedBy": "Kunal Gaurav"
+        },
+        "auditDetail": {
+            "createdBy": "admin",
+            "createdTime": 1672531200000,
+            "lastModifiedBy": "admin",
+            "lastModifiedTime": 1672534800000
+        },
+        "documents": [
+            {
+                "documentType": "OWNER.RECIEPTPHOTO",
+                "fileStoreId": "ba740edc-006d-4a34-98d7-96dd2947c795",
+                "documentUid": "ba740edc-006d-4a34-98d7-96dd2947c795",
+                "latitude": null,
+                "longitude": null
+            }
+        ]
+    },
+    "RequestInfo": {
+        "apiId": "Rainmaker",
+        "authToken": "54552937-0eb8-4cec-910a-182918416f7f",
+        "userInfo": {
+            "id": 909,
+            "uuid": "491381fb-858c-4582-a8cd-24ea08394bb8",
+            "userName": "ASSET_APPROVER",
+            "name": "Asset Approver",
+            "mobileNumber": "8448489439",
+            "emailId": null,
+            "locale": null,
+            "type": "EMPLOYEE",
+            "roles": [
+                {
+                    "name": "Asset Approver",
+                    "code": "ASSET_APPROVER",
+                    "tenantId": "pg.citya"
+                },
+                {
+                    "name": "Asset Allocator",
+                    "code": "ASSET_ALLOCATOR",
+                    "tenantId": "pg.citya"
+                }
+            ],
+            "active": true,
+            "tenantId": "pg.citya",
+            "permanentCity": null
+        },
+        "msgId": "1757656020981|en_IN",
+        "plainAccessRequest": {}
+    }
+}

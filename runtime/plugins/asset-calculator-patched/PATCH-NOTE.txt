@@ -1,0 +1,4 @@
+LOCAL WORKING COPY of upyog-src/municipal-services/asset-calculator (pom.xml + src), NOT part of UPYOG.
+Only change: ProcessDepreciationV2.java, two places Instant.ofEpochMilli(asset.getPurchaseDate())
+-> Instant.ofEpochSecond(...). asset-services stores purchase date in epoch SECONDS; the legacy path (line ~234)
+and the rate lookup (x1000) already treat it as seconds; the scheduled (anniversary) path wrongly used milliseconds.

@@ -1,0 +1,131 @@
+{
+  "tenantId": "pg",
+  "moduleName": "ASSETV2",
+  "Documents": [
+    {
+      "code": "OWNER.ASSETPHOTO",
+      "documentType": "OWNER.ASSETPHOTO",
+      "required": true,
+      "active": true,
+      "additionalDetails": {
+        "enabledActions": {
+          "update": {
+            "disableUpload": true,
+            "disableDropdown": true
+          },
+          "create": {
+            "disableUpload": false,
+            "disableDropdown": false
+          }
+        }
+      },
+      "dropdownData": [
+        {
+          "code": "OWNER.ASSETPHOTO",
+          "active": true
+        }
+      ],
+      "description": "OWNER.ASSETPHOTO_DESCRIPTION"
+    },
+    {
+      "code": "OWNER.RECIEPTPHOTO",
+      "documentType": "OWNER.RECIEPTPHOTO",
+      "required": true,
+      "active": true,
+      "additionalDetails": {
+        "enabledActions": {
+          "update": {
+            "disableUpload": true,
+            "disableDropdown": true
+          },
+          "create": {
+            "disableUpload": false,
+            "disableDropdown": false
+          }
+        }
+      },
+      "dropdownData": [
+        {
+          "code": "OWNER.RECIEPTPHOTO",
+          "active": true
+        }
+      ],
+      "description": "OWNER.RECIEPTPHOTO_DESCRIPTION"
+    },
+    {
+      "code": "OWNER.WORKORDER",
+      "documentType": "OWNER.WORKORDER",
+      "required": false,
+      "active": true,
+      "additionalDetails": {
+        "enabledActions": {
+          "update": {
+            "disableUpload": true,
+            "disableDropdown": true
+          },
+          "create": {
+            "disableUpload": false,
+            "disableDropdown": false
+          }
+        }
+      },
+      "dropdownData": [
+        {
+          "code": "OWNER.WORKORDER",
+          "active": true
+        }
+      ],
+      "description": "OWNER.WORKORDER_DESCRIPTION"
+    },
+    {
+      "code": "OWNER.OWNERSHIPDOC",
+      "documentType": "OWNER.OWNERSHIPDOC",
+      "required": false,
+      "active": true,
+      "additionalDetails": {
+        "enabledActions": {
+          "update": {
+            "disableUpload": true,
+            "disableDropdown": true
+          },
+          "create": {
+            "disableUpload": false,
+            "disableDropdown": false
+          }
+        }
+      },
+      "dropdownData": [
+        {
+          "code": "OWNER.OWNERSHIPDOC",
+          "active": true
+        }
+      ],
+      "description": "OWNER.OWNERSHIPDOC_DESCRIPTION"
+    },
+    {
+      "code": "OWNER.ANYSUPPORTINGDOCUMENT",
+      "documentType": "OWNER.ANYSUPPORTINGDOCUMENT",
+      "required": false,
+      "active": true,
+      "additionalDetails": {
+        "enabledActions": {
+          "update": {
+            "disableUpload": true,
+            "disableDropdown": true
+          },
+          "create": {
+            "disableUpload": false,
+            "disableDropdown": false
+          }
+        }
+      },
+      "dropdownData": [
+        {
+          "code": "OWNER.ANYSUPPORTINGDOCUMENT",
+          "active": true
+        }
+      ],
+      "description": "OWNER.ANYSUPPORTINGDOCUMENT_DESCRIPTION"
+    }
+  ]
+}

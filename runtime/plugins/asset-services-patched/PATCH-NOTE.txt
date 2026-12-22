@@ -1,0 +1,5 @@
+LOCAL WORKING COPY of upyog-src/municipal-services/asset-services (pom.xml + src), NOT part of UPYOG.
+Only change: AssetMaintenanceService.createMaintenance - updateAssetStatusAndUsage is now called only when assetMaintenanceStatus is non-blank.
+Upstream calls it unconditionally; a null status falls into the else branch and marks the asset DISPOSED_AND_SOLD (status -1). The UI form never sends the field.
+Rollback: set $env:ASSET_ORIGINAL=1 before start-services.ps1 (uses the unpatched jar).
+2026-12-21: AssetService.search - a tenant-only search by an ASSET_ADMINISTRATOR (or SUPERUSER) returns every application instead of only the caller's own. AssetQueryBuilder.PAGINATION_WRAPPER - results are ranked by the serial number at the end of the application number (ascending) instead of the application-number text (descending).

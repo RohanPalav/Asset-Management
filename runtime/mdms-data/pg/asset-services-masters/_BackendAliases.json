@@ -1,0 +1,1708 @@
+{
+ "tenantId": "pg",
+ "moduleName": "ASSET",
+ "AssetClassification": [
+  {
+   "name": "Movable",
+   "code": "MOVABLE",
+   "active": true
+  },
+  {
+   "name": "Immovable",
+   "code": "IMMOVABLE",
+   "active": true
+  }
+ ],
+ "AssetParentCategory": [
+  {
+   "name": "Land",
+   "code": "LAND",
+   "active": true,
+   "assetClassification": "IMMOVABLE",
+   "minorCode": "41010"
+  },
+  {
+   "name": "Building",
+   "code": "BUILDING",
+   "active": true,
+   "assetClassification": "IMMOVABLE",
+   "minorCode": "41020"
+  },
+  {
+   "name": "Roads & Bridges",
+   "code": "ROADS_&_BRIDGES",
+   "active": true,
+   "assetClassification": "IMMOVABLE",
+   "minorCode": "41030"
+  },
+  {
+   "name": "Public Lighting",
+   "code": "PUBLIC_LIGHTING",
+   "active": true,
+   "assetClassification": "IMMOVABLE",
+   "minorCode": "41033"
+  },
+  {
+   "name": "Other Fixed Assets",
+   "code": "OTHER_FIXED_ASSETS",
+   "active": true,
+   "assetClassification": "IMMOVABLE",
+   "minorCode": "41080"
+  },
+  {
+   "name": "Service",
+   "code": "SERVICE",
+   "active": true,
+   "assetClassification": "IMMOVABLE"
+  },
+  {
+   "name": "IT",
+   "code": "IT",
+   "active": true,
+   "assetClassification": "MOVABLE"
+  },
+  {
+   "name": "Vehicle",
+   "code": "VEHICLE",
+   "active": true,
+   "assetClassification": "MOVABLE",
+   "minorCode": "41050"
+  },
+  {
+   "name": "Sewerage and Drainage",
+   "code": "SEWERAGE_AND_DRAINAGE",
+   "active": true,
+   "assetClassification": "MOVABLE",
+   "minorCode": "41031"
+  },
+  {
+   "name": "Waterways",
+   "code": "WATERWAYS",
+   "active": true,
+   "assetClassification": "MOVABLE",
+   "minorCode": "41032"
+  },
+  {
+   "name": "Plant and Machinery",
+   "code": "PLANT_AND_MACHINERY",
+   "active": true,
+   "assetClassification": "MOVABLE",
+   "minorCode": "41040"
+  },
+  {
+   "name": "Office and other Equipments",
+   "code": "OFFICE_AND_OTHER_EQUIPMENTS",
+   "active": true,
+   "assetClassification": "MOVABLE",
+   "minorCode": "41060"
+  },
+  {
+   "name": "Furniture, Fixtures, Fittings and Electrical Appliances",
+   "code": "FURNITURE_FIXTURES_FITTINGS_AND_ELECTRICAL_APPLIANCES",
+   "active": true,
+   "assetClassification": "MOVABLE",
+   "minorCode": "41070"
+  },
+  {
+   "name": "Other",
+   "code": "OTHER",
+   "active": true,
+   "assetClassification": "MOVABLE"
+  }
+ ],
+ "AssetCategory": [
+  {
+   "name": "Vacant Land",
+   "code": "VACANT_LAND",
+   "active": true,
+   "assetParentCategory": "LAND"
+  },
+  {
+   "name": "Open Spaces",
+   "code": "OPEN_SPACES",
+   "active": true,
+   "assetParentCategory": "LAND"
+  },
+  {
+   "name": "Parks and Gardens",
+   "code": "PARKS_AND_GARDENS",
+   "active": true,
+   "assetParentCategory": "LAND"
+  },
+  {
+   "name": "Burial Grounds",
+   "code": "BURIAL_GROUNDS",
+   "active": true,
+   "assetParentCategory": "LAND"
+  },
+  {
+   "name": "Cremation Grounds",
+   "code": "CREMATION_GROUNDS",
+   "active": true,
+   "assetParentCategory": "LAND"
+  },
+  {
+   "name": "Athletic Fields",
+   "code": "ATHLETIC_FIELDS",
+   "active": true,
+   "assetParentCategory": "LAND"
+  },
+  {
+   "name": "Market yards/Structures",
+   "code": "MARKET_YARDS_STRUCTURES",
+   "active": true,
+   "assetParentCategory": "LAND"
+  },
+  {
+   "name": "Cultural/Tourism",
+   "code": "CULTURAL_TOURISM",
+   "active": true,
+   "assetParentCategory": "LAND"
+  },
+  {
+   "name": "Waste Landfill Sites",
+   "code": "WASTE_LANDFILL_SITES",
+   "active": true,
+   "assetParentCategory": "LAND"
+  },
+  {
+   "name": "Parks",
+   "code": "PARKS",
+   "active": true,
+   "assetParentCategory": "LAND",
+   "glcode": "4101001"
+  },
+  {
+   "name": "Playground",
+   "code": "PLAYGROUND",
+   "active": true,
+   "assetParentCategory": "LAND",
+   "glcode": "4101002"
+  },
+  {
+   "name": "Agricultural land",
+   "code": "AGRICULTURAL_LAND",
+   "active": true,
+   "assetParentCategory": "LAND",
+   "glcode": "4101003"
+  },
+  {
+   "name": "Vehicle Parking Areas",
+   "code": "VEHICLE_PARKING_AREAS",
+   "active": true,
+   "assetParentCategory": "LAND",
+   "glcode": "4101004"
+  },
+  {
+   "name": "Bus Stands",
+   "code": "BUS_STANDS",
+   "active": true,
+   "assetParentCategory": "LAND",
+   "glcode": "4101005"
+  },
+  {
+   "name": "Cycle Stands",
+   "code": "CYCLE_STANDS",
+   "active": true,
+   "assetParentCategory": "LAND",
+   "glcode": "4101006"
+  },
+  {
+   "name": "Lakes and Ponds",
+   "code": "LAKES_AND_PONDS",
+   "active": true,
+   "assetParentCategory": "LAND",
+   "glcode": "4101007"
+  },
+  {
+   "name": "Administration",
+   "code": "ADMINISTRATION",
+   "active": true,
+   "assetParentCategory": "BUILDING"
+  },
+  {
+   "name": "Commercial",
+   "code": "COMMERCIAL",
+   "active": true,
+   "assetParentCategory": "BUILDING"
+  },
+  {
+   "name": "Education",
+   "code": "EDUCATION",
+   "active": true,
+   "assetParentCategory": "BUILDING"
+  },
+  {
+   "name": "Health",
+   "code": "HEALTH",
+   "active": true,
+   "assetParentCategory": "BUILDING"
+  },
+  {
+   "name": "Industrial",
+   "code": "INDUSTRIAL",
+   "active": true,
+   "assetParentCategory": "BUILDING"
+  },
+  {
+   "name": "Public Facilities",
+   "code": "PUBLIC_FACILITIES",
+   "active": true,
+   "assetParentCategory": "BUILDING"
+  },
+  {
+   "name": "Recreation",
+   "code": "RECREATION",
+   "active": true,
+   "assetParentCategory": "BUILDING"
+  },
+  {
+   "name": "Residential",
+   "code": "RESIDENTIAL",
+   "active": true,
+   "assetParentCategory": "BUILDING"
+  },
+  {
+   "name": "Services",
+   "code": "SERVICES",
+   "active": true,
+   "assetParentCategory": "BUILDING"
+  },
+  {
+   "name": "Storage",
+   "code": "STORAGE",
+   "active": true,
+   "assetParentCategory": "BUILDING"
+  },
+  {
+   "name": "Office Building",
+   "code": "OFFICE_BUILDING",
+   "active": true,
+   "assetParentCategory": "BUILDING",
+   "glcode": "4102001"
+  },
+  {
+   "name": "School Building",
+   "code": "SCHOOL_BUILDING",
+   "active": true,
+   "assetParentCategory": "BUILDING",
+   "glcode": "4102002"
+  },
+  {
+   "name": "Market",
+   "code": "MARKET",
+   "active": true,
+   "assetParentCategory": "BUILDING",
+   "glcode": "4102003"
+  },
+  {
+   "name": "Shopping Mall",
+   "code": "SHOPPING_MALL",
+   "active": true,
+   "assetParentCategory": "BUILDING",
+   "glcode": "4102004"
+  },
+  {
+   "name": "Public Convenience",
+   "code": "PUBLIC_CONVENIENCE",
+   "active": true,
+   "assetParentCategory": "BUILDING",
+   "glcode": "4102005"
+  },
+  {
+   "name": "Community Centre",
+   "code": "COMMUNITY_CENTRE",
+   "active": true,
+   "assetParentCategory": "BUILDING",
+   "glcode": "4102006"
+  },
+  {
+   "name": "Child Welfare Centre",
+   "code": "CHILD_WELFARE_CENTRE",
+   "active": true,
+   "assetParentCategory": "BUILDING",
+   "glcode": "4102007"
+  },
+  {
+   "name": "Polyclinics",
+   "code": "POLYCLINICS",
+   "active": true,
+   "assetParentCategory": "BUILDING",
+   "glcode": "4102008"
+  },
+  {
+   "name": "Milk Booth",
+   "code": "MILK_BOOTH",
+   "active": true,
+   "assetParentCategory": "BUILDING",
+   "glcode": "4102009"
+  },
+  {
+   "name": "Workshop",
+   "code": "WORKSHOP",
+   "active": true,
+   "assetParentCategory": "BUILDING",
+   "glcode": "4102010"
+  },
+  {
+   "name": "Fire Station",
+   "code": "FIRE_STATION",
+   "active": true,
+   "assetParentCategory": "BUILDING",
+   "glcode": "4102011"
+  },
+  {
+   "name": "Store Buildings",
+   "code": "STORE_BUILDINGS",
+   "active": true,
+   "assetParentCategory": "BUILDING",
+   "glcode": "4102012"
+  },
+  {
+   "name": "Staff Quarters",
+   "code": "STAFF_QUARTERS",
+   "active": true,
+   "assetParentCategory": "BUILDING",
+   "glcode": "4102013"
+  },
+  {
+   "name": "Covered Parking Areas",
+   "code": "COVERED_PARKING_AREAS",
+   "active": true,
+   "assetParentCategory": "BUILDING",
+   "glcode": "4102014"
+  },
+  {
+   "name": "Garbage Vats",
+   "code": "GARBAGE_VATS",
+   "active": true,
+   "assetParentCategory": "BUILDING",
+   "glcode": "4102015"
+  },
+  {
+   "name": "Transfer Station",
+   "code": "TRANSFER_STATION",
+   "active": true,
+   "assetParentCategory": "BUILDING",
+   "glcode": "4102016"
+  },
+  {
+   "name": "Fountains",
+   "code": "FOUNTAINS",
+   "active": true,
+   "assetParentCategory": "BUILDING",
+   "glcode": "4102017"
+  },
+  {
+   "name": "Road Infrastructure",
+   "code": "ROAD_INFRASTRUCTURE",
+   "active": true,
+   "assetParentCategory": "SERVICE"
+  },
+  {
+   "name": "Water WorkDistribution",
+   "code": "WATER_WORK_DISTRIBUTION",
+   "active": true,
+   "assetParentCategory": "SERVICE"
+  },
+  {
+   "name": "Drains Including Underground Drain Details",
+   "code": "DRAINS_INCLUDING_UNDERGROUND_DRAINS_DETAILS",
+   "active": true,
+   "assetParentCategory": "SERVICE"
+  },
+  {
+   "name": "Irrigation",
+   "code": "IRRIGATION",
+   "active": true,
+   "assetParentCategory": "SERVICE"
+  },
+  {
+   "name": "Public Lighting System",
+   "code": "PUBLIC_LIGHTING_SYSTEM",
+   "active": true,
+   "assetParentCategory": "SERVICE"
+  },
+  {
+   "name": "Lakes And Ponds",
+   "code": "LAKES_AND_PONDS",
+   "active": true,
+   "assetParentCategory": "SERVICE"
+  },
+  {
+   "name": "Electricity",
+   "code": "ELECTRICITY",
+   "active": true,
+   "assetParentCategory": "SERVICE"
+  },
+  {
+   "name": "Solid Work",
+   "code": "SOLID_WORK",
+   "active": true,
+   "assetParentCategory": "SERVICE"
+  },
+  {
+   "name": "Plants And Machinery",
+   "code": "PLANTS_AND_MACHINERY",
+   "active": true,
+   "assetParentCategory": "SERVICE"
+  },
+  {
+   "name": "Road 30 m. wide",
+   "code": "ROAD_30_M_WIDE",
+   "active": true,
+   "assetParentCategory": "ROADS_&_BRIDGES",
+   "glcode": "4103001"
+  },
+  {
+   "name": "Road 20 m. wide",
+   "code": "ROAD_20_M_WIDE",
+   "active": true,
+   "assetParentCategory": "ROADS_&_BRIDGES",
+   "glcode": "4103002"
+  },
+  {
+   "name": "Road 15 m. wide",
+   "code": "ROAD_15_M_WIDE",
+   "active": true,
+   "assetParentCategory": "ROADS_&_BRIDGES",
+   "glcode": "4103003"
+  },
+  {
+   "name": "Road 10 m. wide",
+   "code": "ROAD_10_M_WIDE",
+   "active": true,
+   "assetParentCategory": "ROADS_&_BRIDGES",
+   "glcode": "4103004"
+  },
+  {
+   "name": "Road 5 m. wide",
+   "code": "ROAD_5_M_WIDE",
+   "active": true,
+   "assetParentCategory": "ROADS_&_BRIDGES",
+   "glcode": "4103005"
+  },
+  {
+   "name": "Road 3 m. wide",
+   "code": "ROAD_3_M_WIDE",
+   "active": true,
+   "assetParentCategory": "ROADS_&_BRIDGES",
+   "glcode": "4103006"
+  },
+  {
+   "name": "Bridge more than 100 m.",
+   "code": "BRIDGE_MORE_THAN_100_M",
+   "active": true,
+   "assetParentCategory": "ROADS_&_BRIDGES",
+   "glcode": "4103007"
+  },
+  {
+   "name": "Bridge less than 100 m.",
+   "code": "BRIDGE_LESS_THAN_100_M",
+   "active": true,
+   "assetParentCategory": "ROADS_&_BRIDGES",
+   "glcode": "4103008"
+  },
+  {
+   "name": "Pavements concrete inter locking slabs",
+   "code": "PAVEMENTS_CONCRETE_INTERLOCKING_SLABS",
+   "active": true,
+   "assetParentCategory": "ROADS_&_BRIDGES",
+   "glcode": "4103009"
+  },
+  {
+   "name": "Pavement with nominal reinforcement for lanes",
+   "code": "PAVEMENT_NOMINAL_REINFORCEMENT_LANES",
+   "active": true,
+   "assetParentCategory": "ROADS_&_BRIDGES",
+   "glcode": "4103010"
+  },
+  {
+   "name": "BT roads with wearing surface, Chip carpet",
+   "code": "BT_ROADS_WEARING_SURFACE_CHIP_CARPET",
+   "active": true,
+   "assetParentCategory": "ROADS_&_BRIDGES",
+   "glcode": "4103011"
+  },
+  {
+   "name": "BT roads with wearing surface BMSDBC",
+   "code": "BT_ROADS_WEARING_SURFACE_BMSDBC",
+   "active": true,
+   "assetParentCategory": "ROADS_&_BRIDGES",
+   "glcode": "4103012"
+  },
+  {
+   "name": "Roads and Pavements Sub grade",
+   "code": "ROADS_PAVEMENTS_SUB_GRADE",
+   "active": true,
+   "assetParentCategory": "ROADS_&_BRIDGES",
+   "glcode": "4103013"
+  },
+  {
+   "name": "Flyovers and grade Separators",
+   "code": "FLYOVERS_GRADE_SEPARATORS",
+   "active": true,
+   "assetParentCategory": "ROADS_&_BRIDGES",
+   "glcode": "4103014"
+  },
+  {
+   "name": "Causeways",
+   "code": "CAUSEWAYS",
+   "active": true,
+   "assetParentCategory": "ROADS_&_BRIDGES",
+   "glcode": "4103015"
+  },
+  {
+   "name": "Culverts",
+   "code": "CULVERTS",
+   "active": true,
+   "assetParentCategory": "ROADS_&_BRIDGES",
+   "glcode": "4103016"
+  },
+  {
+   "name": "Electrical installation",
+   "code": "ELECTRICAL_INSTALLATION",
+   "active": true,
+   "assetParentCategory": "PUBLIC_LIGHTING",
+   "glcode": "4103301"
+  },
+  {
+   "name": "Lamp-Posts",
+   "code": "LAMP_POSTS",
+   "active": true,
+   "assetParentCategory": "PUBLIC_LIGHTING",
+   "glcode": "4103302"
+  },
+  {
+   "name": "Mercury vapor Lamps",
+   "code": "MERCURY_VAPOR_LAMPS",
+   "active": true,
+   "assetParentCategory": "PUBLIC_LIGHTING",
+   "glcode": "4103303"
+  },
+  {
+   "name": "Electrical fittings for Public Lighting",
+   "code": "ELECTRICAL_FITTINGS_PUBLIC_LIGHTING",
+   "active": true,
+   "assetParentCategory": "PUBLIC_LIGHTING",
+   "glcode": "4103304"
+  },
+  {
+   "name": "Insurance spares for Heavy Machinery",
+   "code": "INSURANCE_SPARES_HEAVY_MACHINERY",
+   "active": true,
+   "assetParentCategory": "OTHER_FIXED_ASSETS",
+   "glcode": "4108001"
+  },
+  {
+   "name": "Insurance spares for Heavy Pumps",
+   "code": "INSURANCE_SPARES_HEAVY_PUMPS",
+   "active": true,
+   "assetParentCategory": "OTHER_FIXED_ASSETS",
+   "glcode": "4108002"
+  },
+  {
+   "name": "Heritage Buildings",
+   "code": "HERITAGE_BUILDINGS",
+   "active": true,
+   "assetParentCategory": "OTHER_FIXED_ASSETS",
+   "glcode": "4108003"
+  },
+  {
+   "name": "Historical Assets",
+   "code": "HISTORICAL_ASSETS",
+   "active": true,
+   "assetParentCategory": "OTHER_FIXED_ASSETS",
+   "glcode": "4108004"
+  },
+  {
+   "name": "Work of Art",
+   "code": "WORK_OF_ART",
+   "active": true,
+   "assetParentCategory": "OTHER_FIXED_ASSETS",
+   "glcode": "4108005"
+  },
+  {
+   "name": "LMV",
+   "code": "LMV",
+   "active": true,
+   "assetParentCategory": "VEHICLE"
+  },
+  {
+   "name": "MCWG",
+   "code": "MCWG",
+   "active": true,
+   "assetParentCategory": "VEHICLE"
+  },
+  {
+   "name": "EV",
+   "code": "EV",
+   "active": true,
+   "assetParentCategory": "VEHICLE"
+  },
+  {
+   "name": "HMV",
+   "code": "HMV",
+   "active": true,
+   "assetParentCategory": "VEHICLE"
+  },
+  {
+   "name": "Heavy Vehicles",
+   "code": "HEAVY_VEHICLES",
+   "active": true,
+   "assetParentCategory": "VEHICLE",
+   "glcode": "4105001"
+  },
+  {
+   "name": "Light Vehicles",
+   "code": "LIGHT_VEHICLES",
+   "active": true,
+   "assetParentCategory": "VEHICLE",
+   "glcode": "4105002"
+  },
+  {
+   "name": "Earth-Moving Vehicles",
+   "code": "EARTH_MOVING_VEHICLES",
+   "active": true,
+   "assetParentCategory": "VEHICLE",
+   "glcode": "4105003"
+  },
+  {
+   "name": "Other Vehicles",
+   "code": "OTHER_VEHICLES",
+   "active": true,
+   "assetParentCategory": "VEHICLE",
+   "glcode": "4105004"
+  },
+  {
+   "name": "Computers and Laptops",
+   "code": "COMPUTERS_AND_LAPTOPS",
+   "active": true,
+   "assetParentCategory": "IT"
+  },
+  {
+   "name": "Peripherals",
+   "code": "PERIPHERALS",
+   "active": true,
+   "assetParentCategory": "IT"
+  },
+  {
+   "name": "Networking Equipment",
+   "code": "NETWORKING_EQUIPMENT",
+   "active": true,
+   "assetParentCategory": "IT"
+  },
+  {
+   "name": "Storage Devices",
+   "code": "STORAGE_DEVICES",
+   "active": true,
+   "assetParentCategory": "IT"
+  },
+  {
+   "name": "Servers",
+   "code": "SERVERS",
+   "active": true,
+   "assetParentCategory": "IT"
+  },
+  {
+   "name": "Software Licenses",
+   "code": "SOFTWARE_LICENSES",
+   "active": true,
+   "assetParentCategory": "IT"
+  },
+  {
+   "name": "Computer Accessories",
+   "code": "COMPUTER_ACCESSORIES",
+   "active": true,
+   "assetParentCategory": "IT"
+  },
+  {
+   "name": "IT Consumables",
+   "code": "IT_CONSUMABLES",
+   "active": true,
+   "assetParentCategory": "IT"
+  },
+  {
+   "name": "Software-Service",
+   "code": "SOFTWARE_SERVICE",
+   "active": true,
+   "assetParentCategory": "IT"
+  },
+  {
+   "name": "Office Productivity Software",
+   "code": "OFFICE_PRODUCTIVITY_SOFTWARE",
+   "active": true,
+   "assetParentCategory": "IT"
+  },
+  {
+   "name": "Miscellaneous Equipment",
+   "code": "MISCELLANEOUS_EQUIPMENT",
+   "active": true,
+   "assetParentCategory": "IT"
+  },
+  {
+   "name": "Road Roller",
+   "code": "ROAD_ROLLER",
+   "active": true,
+   "assetParentCategory": "PLANT_AND_MACHINERY",
+   "glcode": "4104001"
+  },
+  {
+   "name": "Medical Equipment",
+   "code": "MEDICAL_EQUIPMENT",
+   "active": true,
+   "assetParentCategory": "PLANT_AND_MACHINERY",
+   "glcode": "4104002"
+  },
+  {
+   "name": "School Equipment",
+   "code": "SCHOOL_EQUIPMENT",
+   "active": true,
+   "assetParentCategory": "PLANT_AND_MACHINERY",
+   "glcode": "4104003"
+  },
+  {
+   "name": "Public Health Equipment",
+   "code": "PUBLIC_HEALTH_EQUIPMENT",
+   "active": true,
+   "assetParentCategory": "PLANT_AND_MACHINERY",
+   "glcode": "4104004"
+  },
+  {
+   "name": "Electrical Equipment",
+   "code": "ELECTRICAL_EQUIPMENT",
+   "active": true,
+   "assetParentCategory": "PLANT_AND_MACHINERY",
+   "glcode": "4104005"
+  },
+  {
+   "name": "Other Equipments",
+   "code": "OTHER_EQUIPMENTS",
+   "active": true,
+   "assetParentCategory": "PLANT_AND_MACHINERY",
+   "glcode": "4104006"
+  },
+  {
+   "name": "Water Supply Source and Transmission System",
+   "code": "WATER_SUPPLY_SOURCE_TRANSMISSION_SYSTEM",
+   "active": true,
+   "assetParentCategory": "WATERWAYS",
+   "glcode": "4103204"
+  },
+  {
+   "name": "Water Distribution System",
+   "code": "WATER_DISTRIBUTION_SYSTEM",
+   "active": true,
+   "assetParentCategory": "WATERWAYS",
+   "glcode": "4103205"
+  },
+  {
+   "name": "Water Distribution System (Mini Water Supply Scheme)",
+   "code": "WATER_DISTRIBUTION_SYSTEM_MINI_WATER_SUPPLY_SCHEME",
+   "active": true,
+   "assetParentCategory": "WATERWAYS",
+   "glcode": "4103206"
+  },
+  {
+   "name": "Storm Water Drains",
+   "code": "STORM_WATER_DRAINS",
+   "active": true,
+   "assetParentCategory": "SEWERAGE_AND_DRAINAGE",
+   "glcode": "4103101"
+  },
+  {
+   "name": "Sewerage System (UGD)",
+   "code": "SEWERAGE_SYSTEM_UGD",
+   "active": true,
+   "assetParentCategory": "SEWERAGE_AND_DRAINAGE",
+   "glcode": "4103102"
+  },
+  {
+   "name": "Roadside Drains",
+   "code": "ROADSIDE_DRAINS",
+   "active": true,
+   "assetParentCategory": "SEWERAGE_AND_DRAINAGE",
+   "glcode": "4103103"
+  },
+  {
+   "name": "Typewriters",
+   "code": "TYPEWRITERS",
+   "active": true,
+   "assetParentCategory": "OFFICE_AND_OTHER_EQUIPMENTS",
+   "glcode": "4106001"
+  },
+  {
+   "name": "Photocopy Machines",
+   "code": "PHOTOCOPY_MACHINES",
+   "active": true,
+   "assetParentCategory": "OFFICE_AND_OTHER_EQUIPMENTS",
+   "glcode": "4106002"
+  },
+  {
+   "name": "Communication and Telecom Equipment",
+   "code": "COMMUNICATION_AND_TELECOM_EQUIPMENT",
+   "active": true,
+   "assetParentCategory": "OFFICE_AND_OTHER_EQUIPMENTS",
+   "glcode": "4106003"
+  },
+  {
+   "name": "Equipment",
+   "code": "EQUIPMENT",
+   "active": true,
+   "assetParentCategory": "OFFICE_AND_OTHER_EQUIPMENTS",
+   "glcode": "4106004"
+  },
+  {
+   "name": "Office Equipment",
+   "code": "OFFICE_EQUIPMENT",
+   "active": true,
+   "assetParentCategory": "OFFICE_AND_OTHER_EQUIPMENTS",
+   "glcode": "4106005"
+  },
+  {
+   "name": "Other Equipments",
+   "code": "OTHER_EQUIPMENTS",
+   "active": true,
+   "assetParentCategory": "OFFICE_AND_OTHER_EQUIPMENTS",
+   "glcode": "4106006"
+  },
+  {
+   "name": "Computers",
+   "code": "COMPUTERS",
+   "active": true,
+   "assetParentCategory": "OFFICE_AND_OTHER_EQUIPMENTS",
+   "glcode": "4106007"
+  },
+  {
+   "name": "Computer Network",
+   "code": "COMPUTER_NETWORK",
+   "active": true,
+   "assetParentCategory": "OFFICE_AND_OTHER_EQUIPMENTS",
+   "glcode": "4106008"
+  },
+  {
+   "name": "Printers",
+   "code": "PRINTERS",
+   "active": true,
+   "assetParentCategory": "OFFICE_AND_OTHER_EQUIPMENTS",
+   "glcode": "4106009"
+  },
+  {
+   "name": "Network Server",
+   "code": "NETWORK_SERVER",
+   "active": true,
+   "assetParentCategory": "OFFICE_AND_OTHER_EQUIPMENTS",
+   "glcode": "4106010"
+  },
+  {
+   "name": "Other Computer Equipments",
+   "code": "OTHER_COMPUTER_EQUIPMENTS",
+   "active": true,
+   "assetParentCategory": "OFFICE_AND_OTHER_EQUIPMENTS",
+   "glcode": "4106011"
+  },
+  {
+   "name": "Insurance spares for Generators",
+   "code": "INSURANCE_SPARES_FOR_GENERATORS",
+   "active": true,
+   "assetParentCategory": "OFFICE_AND_OTHER_EQUIPMENTS",
+   "glcode": "4106012"
+  },
+  {
+   "name": "Wooden Chairs",
+   "code": "WOODEN_CHAIRS",
+   "active": true,
+   "assetParentCategory": "FURNITURE_FIXTURES_FITTINGS_AND_ELECTRICAL_APPLIANCES",
+   "glcode": "4107001"
+  },
+  {
+   "name": "Cupboards",
+   "code": "CUPBOARDS",
+   "active": true,
+   "assetParentCategory": "FURNITURE_FIXTURES_FITTINGS_AND_ELECTRICAL_APPLIANCES",
+   "glcode": "4107002"
+  },
+  {
+   "name": "Water Coolers",
+   "code": "WATER_COOLERS",
+   "active": true,
+   "assetParentCategory": "FURNITURE_FIXTURES_FITTINGS_AND_ELECTRICAL_APPLIANCES",
+   "glcode": "4107003"
+  },
+  {
+   "name": "Refrigerators",
+   "code": "REFRIGERATORS",
+   "active": true,
+   "assetParentCategory": "FURNITURE_FIXTURES_FITTINGS_AND_ELECTRICAL_APPLIANCES",
+   "glcode": "4107004"
+  },
+  {
+   "name": "Fans",
+   "code": "FANS",
+   "active": true,
+   "assetParentCategory": "FURNITURE_FIXTURES_FITTINGS_AND_ELECTRICAL_APPLIANCES",
+   "glcode": "4107005"
+  },
+  {
+   "name": "TV",
+   "code": "TV",
+   "active": true,
+   "assetParentCategory": "FURNITURE_FIXTURES_FITTINGS_AND_ELECTRICAL_APPLIANCES",
+   "glcode": "4107006"
+  },
+  {
+   "name": "Light Fittings",
+   "code": "LIGHT_FITTINGS",
+   "active": true,
+   "assetParentCategory": "FURNITURE_FIXTURES_FITTINGS_AND_ELECTRICAL_APPLIANCES",
+   "glcode": "4107007"
+  },
+  {
+   "name": "Power Points",
+   "code": "POWER_POINTS",
+   "active": true,
+   "assetParentCategory": "FURNITURE_FIXTURES_FITTINGS_AND_ELECTRICAL_APPLIANCES",
+   "glcode": "4107008"
+  },
+  {
+   "name": "Furnitures and Fixtures",
+   "code": "FURNITURES_AND_FIXTURES",
+   "active": true,
+   "assetParentCategory": "OTHER"
+  },
+  {
+   "name": "Office equipments",
+   "code": "OFFICE_EQUIPMENTS",
+   "active": true,
+   "assetParentCategory": "OTHER"
+  },
+  {
+   "name": "Other equipments",
+   "code": "OTHER_EQUIPMENTS",
+   "active": true,
+   "assetParentCategory": "OTHER"
+  }
+ ],
+ "AssetSubCategory": [
+  {
+   "name": "Roads, streets, lanes",
+   "code": "ROADS_STREETS_LANES",
+   "active": true,
+   "assetCategory": "ROAD_INFRASTRUCTURE"
+  },
+  {
+   "name": "Street Lighting, Smart Poles, Traffic lights",
+   "code": "STREET_LIGHTING_SMART_POLES_TRAFFIC_LIGHTS",
+   "active": true,
+   "assetCategory": "ROAD_INFRASTRUCTURE"
+  },
+  {
+   "name": "CCTV surveillance",
+   "code": "CCTV_SURVEILLANCE",
+   "active": true,
+   "assetCategory": "ROAD_INFRASTRUCTURE"
+  },
+  {
+   "name": "Bridges, culverts, flyovers, subway, causeway, Round-about",
+   "code": "BRIDGES_CULVERTS_FLYOVERS_SUBWAY_CAUSEWAY_ROUND_ABOUT",
+   "active": true,
+   "assetCategory": "ROAD_INFRASTRUCTURE"
+  },
+  {
+   "name": "Others (footpath, cycle track, etc.)",
+   "code": "OTHERS_FOOTPATH_CYCLE_TRACK_ETC",
+   "active": true,
+   "assetCategory": "ROAD_INFRASTRUCTURE"
+  },
+  {
+   "name": "Street Furnitures and Fixtures, Signages",
+   "code": "STREET_FURNITURES_AND_FIXTURES_SIGNAGES",
+   "active": true,
+   "assetCategory": "ROAD_INFRASTRUCTURE"
+  },
+  {
+   "name": "Advertisement",
+   "code": "ADVERTISEMENT",
+   "active": true,
+   "assetCategory": "ROAD_INFRASTRUCTURE"
+  },
+  {
+   "name": "Infrastructure (Source of Water)",
+   "code": "INFRASTRUCTURE_SOURCE_OF_WATER",
+   "active": true,
+   "assetCategory": "WATER_WORK_DISTRIBUTION"
+  },
+  {
+   "name": "Treatment",
+   "code": "TREATMENT",
+   "active": true,
+   "assetCategory": "WATER_WORK_DISTRIBUTION"
+  },
+  {
+   "name": "Storage Facility",
+   "code": "STORAGE_FACILITY",
+   "active": true,
+   "assetCategory": "WATER_WORK_DISTRIBUTION"
+  },
+  {
+   "name": "Pipeline",
+   "code": "PIPELINE",
+   "active": true,
+   "assetCategory": "WATER_WORK_DISTRIBUTION"
+  },
+  {
+   "name": "NA",
+   "code": "NA",
+   "active": true,
+   "assetCategory": "WATER_WORK_DISTRIBUTION"
+  },
+  {
+   "name": "NA",
+   "code": "NA",
+   "active": true,
+   "assetCategory": "ADMINISTRATION"
+  },
+  {
+   "name": "NA",
+   "code": "NA",
+   "active": true,
+   "assetCategory": "ATHLETIC_FIELDS"
+  },
+  {
+   "name": "NA",
+   "code": "NA",
+   "active": true,
+   "assetCategory": "BURIAL_GROUNDS"
+  },
+  {
+   "name": "NA",
+   "code": "NA",
+   "active": true,
+   "assetCategory": "COMMERCIAL"
+  },
+  {
+   "name": "NA",
+   "code": "NA",
+   "active": true,
+   "assetCategory": "CREMATION_GROUNDS"
+  },
+  {
+   "name": "NA",
+   "code": "NA",
+   "active": true,
+   "assetCategory": "CULTURAL_TOURISM"
+  },
+  {
+   "name": "NA",
+   "code": "NA",
+   "active": true,
+   "assetCategory": "DRAINS_INCLUDING_UNDERGROUND_DRAINS_DETAILS"
+  },
+  {
+   "name": "NA",
+   "code": "NA",
+   "active": true,
+   "assetCategory": "EDUCATION"
+  },
+  {
+   "name": "NA",
+   "code": "NA",
+   "active": true,
+   "assetCategory": "ELECTRICITY"
+  },
+  {
+   "name": "Wall Fan",
+   "code": "WALL_FAN",
+   "active": true,
+   "assetCategory": "FURNITURES_AND_FIXTURES"
+  },
+  {
+   "name": "Ceiling Light",
+   "code": "CEILING_LIGHT",
+   "active": true,
+   "assetCategory": "FURNITURES_AND_FIXTURES"
+  },
+  {
+   "name": "Office Chair",
+   "code": "OFFICE_CHAIR",
+   "active": true,
+   "assetCategory": "FURNITURES_AND_FIXTURES"
+  },
+  {
+   "name": "Office Desk",
+   "code": "OFFICE_DESK",
+   "active": true,
+   "assetCategory": "FURNITURES_AND_FIXTURES"
+  },
+  {
+   "name": "Visitor Chair",
+   "code": "VISITOR_CHAIR",
+   "active": true,
+   "assetCategory": "FURNITURES_AND_FIXTURES"
+  },
+  {
+   "name": "NA",
+   "code": "NA",
+   "active": true,
+   "assetCategory": "FURNITURES_AND_FIXTURES"
+  },
+  {
+   "name": "NA",
+   "code": "NA",
+   "active": true,
+   "assetCategory": "HEALTH"
+  },
+  {
+   "name": "NA",
+   "code": "NA",
+   "active": true,
+   "assetCategory": "INDUSTRIAL"
+  },
+  {
+   "name": "NA",
+   "code": "NA",
+   "active": true,
+   "assetCategory": "IRRIGATION"
+  },
+  {
+   "name": "NA",
+   "code": "NA",
+   "active": true,
+   "assetCategory": "LAKES_AND_PONDS"
+  },
+  {
+   "name": "NA",
+   "code": "NA",
+   "active": true,
+   "assetCategory": "MARKET_YARDS_STRUCTURES"
+  },
+  {
+   "name": "NA",
+   "code": "NA",
+   "active": true,
+   "assetCategory": "OFFICE_EQUIPMENTS"
+  },
+  {
+   "name": "NA",
+   "code": "NA",
+   "active": true,
+   "assetCategory": "OPEN_SPACES"
+  },
+  {
+   "name": "NA",
+   "code": "NA",
+   "active": true,
+   "assetCategory": "PARKS_AND_GARDENS"
+  },
+  {
+   "name": "NA",
+   "code": "NA",
+   "active": true,
+   "assetCategory": "PLANTS_AND_MACHINERY"
+  },
+  {
+   "name": "NA",
+   "code": "NA",
+   "active": true,
+   "assetCategory": "PUBLIC_FACILITIES"
+  },
+  {
+   "name": "NA",
+   "code": "NA",
+   "active": true,
+   "assetCategory": "PUBLIC_LIGHTING_SYSTEM"
+  },
+  {
+   "name": "NA",
+   "code": "NA",
+   "active": true,
+   "assetCategory": "RECREATION"
+  },
+  {
+   "name": "NA",
+   "code": "NA",
+   "active": true,
+   "assetCategory": "RESIDENTIAL"
+  },
+  {
+   "name": "NA",
+   "code": "NA",
+   "active": true,
+   "assetCategory": "ROAD_INFRASTRUCTURE"
+  },
+  {
+   "name": "NA",
+   "code": "NA",
+   "active": true,
+   "assetCategory": "SERVICES"
+  },
+  {
+   "name": "NA",
+   "code": "NA",
+   "active": true,
+   "assetCategory": "SOLID_WORK"
+  },
+  {
+   "name": "NA",
+   "code": "NA",
+   "active": true,
+   "assetCategory": "STORAGE"
+  },
+  {
+   "name": "NA",
+   "code": "NA",
+   "active": true,
+   "assetCategory": "VACANT_LAND"
+  },
+  {
+   "name": "NA",
+   "code": "NA",
+   "active": true,
+   "assetCategory": "VEHICLES"
+  },
+  {
+   "name": "NA",
+   "code": "NA",
+   "active": true,
+   "assetCategory": "WASTE_LANDFILL_SITES"
+  },
+  {
+   "name": "NA",
+   "code": "NA",
+   "active": true,
+   "assetCategory": "WATER_WORK_DISTRIBUTION"
+  },
+  {
+   "name": "NA",
+   "code": "NA",
+   "active": true,
+   "assetCategory": "OTHER_EQUIPMENTS"
+  },
+  {
+   "name": "Desktop computers",
+   "code": "DESKTOP_COMPUTERS",
+   "active": true,
+   "assetCategory": "COMPUTERS_AND_LAPTOPS"
+  },
+  {
+   "name": "Laptop computers",
+   "code": "LAPTOP_COMPUTERS",
+   "active": true,
+   "assetCategory": "COMPUTERS_AND_LAPTOPS"
+  },
+  {
+   "name": "Tablets",
+   "code": "TABLETS",
+   "active": true,
+   "assetCategory": "COMPUTERS_AND_LAPTOPS"
+  },
+  {
+   "name": "Workstations",
+   "code": "WORKSTATIONS",
+   "active": true,
+   "assetCategory": "COMPUTERS_AND_LAPTOPS"
+  },
+  {
+   "name": "Computer mouses",
+   "code": "COMPUTER_MOUSES",
+   "active": true,
+   "assetCategory": "PERIPHERALS"
+  },
+  {
+   "name": "Keyboards",
+   "code": "KEYBOARDS",
+   "active": true,
+   "assetCategory": "PERIPHERALS"
+  },
+  {
+   "name": "Monitors",
+   "code": "MONITORS",
+   "active": true,
+   "assetCategory": "PERIPHERALS"
+  },
+  {
+   "name": "Printers",
+   "code": "PRINTERS",
+   "active": true,
+   "assetCategory": "PERIPHERALS"
+  },
+  {
+   "name": "Projectors",
+   "code": "PROJECTORS",
+   "active": true,
+   "assetCategory": "PERIPHERALS"
+  },
+  {
+   "name": "CD/DVD",
+   "code": "CD/DVD",
+   "active": true,
+   "assetCategory": "PERIPHERALS"
+  },
+  {
+   "name": "Scanners",
+   "code": "SCANNERS",
+   "active": true,
+   "assetCategory": "PERIPHERALS"
+  },
+  {
+   "name": "CCTV Camera",
+   "code": "CCTV_CAMERA",
+   "active": true,
+   "assetCategory": "PERIPHERALS"
+  },
+  {
+   "name": "CCTV DVR",
+   "code": "CCTV_DVR",
+   "active": true,
+   "assetCategory": "PERIPHERALS"
+  },
+  {
+   "name": "Smart Boards",
+   "code": "SMART_BOARDS",
+   "active": true,
+   "assetCategory": "PERIPHERALS"
+  },
+  {
+   "name": "POE Switch",
+   "code": "POE_SWITCH",
+   "active": true,
+   "assetCategory": "PERIPHERALS"
+  },
+  {
+   "name": "Photocopier",
+   "code": "PHOTOCOPIER",
+   "active": true,
+   "assetCategory": "PERIPHERALS"
+  },
+  {
+   "name": "Switches",
+   "code": "SWITCHES",
+   "active": true,
+   "assetCategory": "NETWORKING_EQUIPMENT"
+  },
+  {
+   "name": "Modems",
+   "code": "MODEMS",
+   "active": true,
+   "assetCategory": "NETWORKING_EQUIPMENT"
+  },
+  {
+   "name": "Network Cables",
+   "code": "NETWORK_CABLES",
+   "active": true,
+   "assetCategory": "NETWORKING_EQUIPMENT"
+  },
+  {
+   "name": "Access points",
+   "code": "ACCESS_POINTS",
+   "active": true,
+   "assetCategory": "NETWORKING_EQUIPMENT"
+  },
+  {
+   "name": "Hub",
+   "code": "HUB",
+   "active": true,
+   "assetCategory": "NETWORKING_EQUIPMENT"
+  },
+  {
+   "name": "Hard drives (HDDs)",
+   "code": "HARD_DRIVES_HDDS",
+   "active": true,
+   "assetCategory": "STORAGE_DEVICES"
+  },
+  {
+   "name": "Solid-state drives (SSDs)",
+   "code": "SOLID_STATE_DRIVES_SSDS",
+   "active": true,
+   "assetCategory": "STORAGE_DEVICES"
+  },
+  {
+   "name": "Network-attached storage (NAS)",
+   "code": "NETWORK_ATTACHED_STORAGE_NAS",
+   "active": true,
+   "assetCategory": "STORAGE_DEVICES"
+  },
+  {
+   "name": "Physical servers",
+   "code": "PHYSICAL_SERVERS",
+   "active": true,
+   "assetCategory": "SERVERS"
+  },
+  {
+   "name": "Power Supply Units",
+   "code": "POWER_SUPPLY_UNITS",
+   "active": true,
+   "assetCategory": "SERVERS"
+  },
+  {
+   "name": "Fire Suppression Systems",
+   "code": "FIRE_SUPPRESSION_SYSTEMS",
+   "active": true,
+   "assetCategory": "SERVERS"
+  },
+  {
+   "name": "Racks",
+   "code": "RACKS",
+   "active": true,
+   "assetCategory": "SERVERS"
+  },
+  {
+   "name": "Cooling Systems",
+   "code": "COOLING_SYSTEMS",
+   "active": true,
+   "assetCategory": "SERVERS"
+  },
+  {
+   "name": "Virtual servers (VMs)",
+   "code": "VIRTUAL_SERVERS_VMS",
+   "active": true,
+   "assetCategory": "SERVERS"
+  },
+  {
+   "name": "Ink Cartridges",
+   "code": "INK_CARTRIDGES",
+   "active": true,
+   "assetCategory": "IT_CONSUMABLES"
+  },
+  {
+   "name": "Toner Cartridges",
+   "code": "TONER_CARTRIDGES",
+   "active": true,
+   "assetCategory": "IT_CONSUMABLES"
+  },
+  {
+   "name": "Printer Paper",
+   "code": "PRINTER_PAPER",
+   "active": true,
+   "assetCategory": "IT_CONSUMABLES"
+  },
+  {
+   "name": "Battery Replacements",
+   "code": "BATTERY_REPLACEMENTS",
+   "active": true,
+   "assetCategory": "IT_CONSUMABLES"
+  },
+  {
+   "name": "Cooling Systems",
+   "code": "COOLING_SYSTEMS",
+   "active": true,
+   "assetCategory": "IT_CONSUMABLES"
+  },
+  {
+   "name": "Smart Phones",
+   "code": "SMART_PHONES",
+   "active": true,
+   "assetCategory": "MISCELLANEOUS_EQUIPMENT"
+  },
+  {
+   "name": "UPS (Uninterruptible Power Supply)",
+   "code": "UPS_UNINTERRUPTIBLE_POWER_SUPPLY",
+   "active": true,
+   "assetCategory": "MISCELLANEOUS_EQUIPMENT"
+  },
+  {
+   "name": "Backup Batteries",
+   "code": "BACKUP_BATTERIES",
+   "active": true,
+   "assetCategory": "MISCELLANEOUS_EQUIPMENT"
+  },
+  {
+   "name": "Cooling Systems",
+   "code": "COOLING_SYSTEMS",
+   "active": true,
+   "assetCategory": "MISCELLANEOUS_EQUIPMENT"
+  },
+  {
+   "name": "Power Cables",
+   "code": "POWER_CABLES",
+   "active": true,
+   "assetCategory": "MISCELLANEOUS_EQUIPMENT"
+  },
+  {
+   "name": "Desk Phones",
+   "code": "DESK_PHONES",
+   "active": true,
+   "assetCategory": "MISCELLANEOUS_EQUIPMENT"
+  },
+  {
+   "name": "Conference Phones",
+   "code": "CONFERENCE_PHONES",
+   "active": true,
+   "assetCategory": "MISCELLANEOUS_EQUIPMENT"
+  },
+  {
+   "name": "Monitor Stands",
+   "code": "MONITOR_STANDS",
+   "active": true,
+   "assetCategory": "MISCELLANEOUS_EQUIPMENT"
+  },
+  {
+   "name": "WIFI Dongle",
+   "code": "WIFI_DONGLE",
+   "active": true,
+   "assetCategory": "MISCELLANEOUS_EQUIPMENT"
+  },
+  {
+   "name": "Attendance Device",
+   "code": "ATTENDANCE_DEVICE",
+   "active": true,
+   "assetCategory": "MISCELLANEOUS_EQUIPMENT"
+  },
+  {
+   "name": "Fax Machine",
+   "code": "FAX_MACHINE",
+   "active": true,
+   "assetCategory": "MISCELLANEOUS_EQUIPMENT"
+  },
+  {
+   "name": "Processor",
+   "code": "PROCESSOR",
+   "active": true,
+   "assetCategory": "MISCELLANEOUS_EQUIPMENT"
+  },
+  {
+   "name": "Card Reader",
+   "code": "CARD_READER",
+   "active": true,
+   "assetCategory": "MISCELLANEOUS_EQUIPMENT"
+  },
+  {
+   "name": "RAM",
+   "code": "RAM",
+   "active": true,
+   "assetCategory": "MISCELLANEOUS_EQUIPMENT"
+  },
+  {
+   "name": "Power Supply Adapter",
+   "code": "POWER_SUPPLY_ADAPTER",
+   "active": true,
+   "assetCategory": "MISCELLANEOUS_EQUIPMENT"
+  },
+  {
+   "name": "HDMI Cable",
+   "code": "HDMI_CABLE",
+   "active": true,
+   "assetCategory": "MISCELLANEOUS_EQUIPMENT"
+  },
+  {
+   "name": "Ethernet Cable",
+   "code": "ETHERNET_CABLE",
+   "active": true,
+   "assetCategory": "MISCELLANEOUS_EQUIPMENT"
+  },
+  {
+   "name": "USB drives",
+   "code": "USB_DRIVES",
+   "active": true,
+   "assetCategory": "COMPUTER_ACCESSORIES"
+  },
+  {
+   "name": "Webcams",
+   "code": "WEBCAMS",
+   "active": true,
+   "assetCategory": "COMPUTER_ACCESSORIES"
+  },
+  {
+   "name": "Headsets",
+   "code": "HEADSETS",
+   "active": true,
+   "assetCategory": "COMPUTER_ACCESSORIES"
+  },
+  {
+   "name": "Speakers",
+   "code": "SPEAKERS",
+   "active": true,
+   "assetCategory": "COMPUTER_ACCESSORIES"
+  },
+  {
+   "name": "Video Conferencing Equipment",
+   "code": "VIDEO_CONFERENCING_EQUIPMENT",
+   "active": true,
+   "assetCategory": "COMPUTER_ACCESSORIES"
+  },
+  {
+   "name": "External hard drives",
+   "code": "EXTERNAL_HARD_DRIVES",
+   "active": true,
+   "assetCategory": "COMPUTER_ACCESSORIES"
+  },
+  {
+   "name": "Data Recovery",
+   "code": "DATA_RECOVERY",
+   "active": true,
+   "assetCategory": "SOFTWARE_SERVICE"
+  },
+  {
+   "name": "Windows Installation",
+   "code": "WINDOWS_INSTALLATION",
+   "active": true,
+   "assetCategory": "SOFTWARE_SERVICE"
+  },
+  {
+   "name": "Antivirus Software",
+   "code": "ANTIVIRUS_SOFTWARE",
+   "active": true,
+   "assetCategory": "SECURITY_SOFTWARE"
+  },
+  {
+   "name": "Firewall Software",
+   "code": "FIREWALL_SOFTWARE",
+   "active": true,
+   "assetCategory": "SECURITY_SOFTWARE"
+  },
+  {
+   "name": "Encryption Software",
+   "code": "ENCRYPTION_SOFTWARE",
+   "active": true,
+   "assetCategory": "SECURITY_SOFTWARE"
+  },
+  {
+   "name": "Software License , Certificate",
+   "code": "SOFTWARE_LICENSE_CERTIFICATE",
+   "active": true,
+   "assetCategory": "SOFTWARE_LICENSES"
+  },
+  {
+   "name": "Microsoft Office Suite",
+   "code": "MICROSOFT_OFFICE_SUITE",
+   "active": true,
+   "assetCategory": "OFFICE_PRODUCTIVITY_SOFTWARE"
+  },
+  {
+   "name": "Google Workspace",
+   "code": "GOOGLE_WORKSPACE",
+   "active": true,
+   "assetCategory": "OFFICE_PRODUCTIVITY_SOFTWARE"
+  },
+  {
+   "name": "Adobe Creative Suite",
+   "code": "ADOBE_CREATIVE_SUITE",
+   "active": true,
+   "assetCategory": "OFFICE_PRODUCTIVITY_SOFTWARE"
+  },
+  {
+   "name": "NA",
+   "code": "NA",
+   "active": true,
+   "assetCategory": "LMV"
+  },
+  {
+   "name": "NA",
+   "code": "NA",
+   "active": true,
+   "assetCategory": "MCWG"
+  },
+  {
+   "name": "NA",
+   "code": "NA",
+   "active": true,
+   "assetCategory": "EV"
+  },
+  {
+   "name": "NA",
+   "code": "NA",
+   "active": true,
+   "assetCategory": "HMV"
+  }
+ ]
+}

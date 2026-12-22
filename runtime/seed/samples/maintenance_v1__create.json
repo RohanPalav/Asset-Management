@@ -1,0 +1,79 @@
+{
+    "AssetMaintenance": {
+        "maintenanceId": "",
+        "assetId": "292c3bd8-4060-4efa-9f0d-d1fc81926625",
+        "tenantId": "pg.citya",
+        "warrantyStatus": "IN_AMC",
+        "assetWarrantyDescription": "sdfdsf",
+        "amcDetails": "sdfsd",
+        "assetMaintenanceDate": 1756771200,
+        "assetNextMaintenanceDate": null,
+        "maintenanceType": "CORRECTIVE",
+        "paymentType": "BANK_TRANSFER",
+        "costOfMaintenance": "",
+        "description": "warranty",
+        "vendor": "dsfs",
+        "maintenanceCycle": "QUARTERLY",
+        "partsAddedOrReplaced": "sdfsdf",
+        "preConditionRemarks": "dfsdf",
+        "postConditionRemarks": "dsfsdf",
+        "isAMCExpired": true,
+        "isWarrantyExpired": false,
+        "isLifeOfAssetAffected": "TRUE",
+        "assetMaintenanceIncreasedYear": "2",
+        "documents": [
+            {
+                "documentType": "ASSET.MAINTENANCE.DOC3",
+                "fileStoreId": "16ce3c83-a416-4e60-b6ff-1eaa1a47c278",
+                "documentUid": "16ce3c83-a416-4e60-b6ff-1eaa1a47c278"
+            },
+            {
+                "documentType": "ASSET.MAINTENANCE.DOC1",
+                "fileStoreId": "ba1ca218-ca65-438c-9a2e-519acf799f3e",
+                "documentUid": "ba1ca218-ca65-438c-9a2e-519acf799f3e"
+            },
+            {
+                "documentType": "ASSET.MAINTENANCE.DOC2",
+                "fileStoreId": "48e2932e-432b-4f83-8b0a-09229f107fbc",
+                "documentUid": "48e2932e-432b-4f83-8b0a-09229f107fbc"
+            }
+        ],
+        "auditDetails": {
+            "createdBy": "",
+            "createdTime": "",
+            "lastModifiedBy": "",
+            "lastModifiedTime": ""
+        }
+    },
+    "RequestInfo": {
+        "apiId": "Rainmaker",
+        "authToken": "54552937-0eb8-4cec-910a-182918416f7f",
+        "userInfo": {
+            "id": 909,
+            "uuid": "491381fb-858c-4582-a8cd-24ea08394bb8",
+            "userName": "ASSET_APPROVER",
+            "name": "Asset Approver",
+            "mobileNumber": "8448489439",
+            "emailId": null,
+            "locale": null,
+            "type": "EMPLOYEE",
+            "roles": [
+                {
+                    "name": "Asset Approver",
+                    "code": "ASSET_APPROVER",
+                    "tenantId": "pg.citya"
+                },
+                {
+                    "name": "Asset Allocator",
+                    "code": "ASSET_ALLOCATOR",
+                    "tenantId": "pg.citya"
+                }
+            ],
+            "active": true,
+            "tenantId": "pg.citya",
+            "permanentCity": null
+        },
+        "msgId": "1757659710772|en_IN",
+        "plainAccessRequest": {}
+    }
+}

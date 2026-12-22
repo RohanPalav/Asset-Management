@@ -1,0 +1,153 @@
+﻿{
+    "RequestInfo":  {
+                        "authToken":  "local-test-token",
+                        "apiId":  "Rainmaker",
+                        "userInfo":  {
+                                         "id":  909,
+                                         "userName":  "ASSET_APPROVER",
+                                         "name":  "Asset Approver",
+                                         "type":  "EMPLOYEE",
+                                         "tenantId":  "pg.citya",
+                                         "uuid":  "491381fb-858c-4582-a8cd-24ea08394bb8",
+                                         "roles":  [
+                                                       {
+                                                           "tenantId":  "pg.citya",
+                                                           "code":  "ASSET_INITIATOR",
+                                                           "name":  "Asset Initiator"
+                                                       },
+                                                       {
+                                                           "tenantId":  "pg.citya",
+                                                           "code":  "ASSET_VERIFIER",
+                                                           "name":  "Asset Verifier"
+                                                       },
+                                                       {
+                                                           "tenantId":  "pg.citya",
+                                                           "code":  "ASSET_APPROVER",
+                                                           "name":  "Asset Approver"
+                                                       },
+                                                       {
+                                                           "tenantId":  "pg.citya",
+                                                           "code":  "ASSET_ALLOCATOR",
+                                                           "name":  "Asset Allocator"
+                                                       }
+                                                   ],
+                                         "active":  true
+                                     },
+                        "msgId":  "1|en_IN"
+                    },
+    "BusinessServices":  [
+                             {
+                                 "tenantId":  "pg",
+                                 "states":  [
+                                                {
+                                                    "isStartState":  true,
+                                                    "docUploadRequired":  false,
+                                                    "state":  null,
+                                                    "sla":  null,
+                                                    "applicationStatus":  null,
+                                                    "actions":  [
+                                                                    {
+                                                                        "nextState":  "INITIATED",
+                                                                        "roles":  [
+                                                                                      "ASSET_INITIATOR"
+                                                                                  ],
+                                                                        "action":  "INITIATE"
+                                                                    }
+                                                                ],
+                                                    "isStateUpdatable":  true,
+                                                    "isTerminateState":  false
+                                                },
+                                                {
+                                                    "isStartState":  false,
+                                                    "docUploadRequired":  false,
+                                                    "state":  "INITIATED",
+                                                    "sla":  null,
+                                                    "applicationStatus":  "INITIATED",
+                                                    "actions":  [
+                                                                    {
+                                                                        "nextState":  "VERIFIED",
+                                                                        "roles":  [
+                                                                                      "ASSET_VERIFIER"
+                                                                                  ],
+                                                                        "action":  "VERIFY"
+                                                                    },
+                                                                    {
+                                                                        "nextState":  "REJECTED",
+                                                                        "roles":  [
+                                                                                      "ASSET_VERIFIER"
+                                                                                  ],
+                                                                        "action":  "REJECT"
+                                                                    },
+                                                                    {
+                                                                        "nextState":  "INITIATED",
+                                                                        "roles":  [
+                                                                                      "ASSET_INITIATOR"
+                                                                                  ],
+                                                                        "action":  "SUBMIT"
+                                                                    }
+                                                                ],
+                                                    "isStateUpdatable":  true,
+                                                    "isTerminateState":  false
+                                                },
+                                                {
+                                                    "isStartState":  false,
+                                                    "docUploadRequired":  false,
+                                                    "state":  "VERIFIED",
+                                                    "sla":  null,
+                                                    "applicationStatus":  "VERIFIED",
+                                                    "actions":  [
+                                                                    {
+                                                                        "nextState":  "APPROVED",
+                                                                        "roles":  [
+                                                                                      "ASSET_APPROVER"
+                                                                                  ],
+                                                                        "action":  "APPROVE"
+                                                                    },
+                                                                    {
+                                                                        "nextState":  "REJECTED",
+                                                                        "roles":  [
+                                                                                      "ASSET_APPROVER"
+                                                                                  ],
+                                                                        "action":  "REJECT"
+                                                                    }
+                                                                ],
+                                                    "isStateUpdatable":  false,
+                                                    "isTerminateState":  false
+                                                },
+                                                {
+                                                    "isStartState":  false,
+                                                    "docUploadRequired":  false,
+                                                    "state":  "REJECTED",
+                                                    "sla":  null,
+                                                    "applicationStatus":  "REJECTED",
+                                                    "actions":  [
+                                                                    {
+                                                                        "nextState":  "INITIATED",
+                                                                        "roles":  [
+                                                                                      "ASSET_INITIATOR"
+                                                                                  ],
+                                                                        "action":  "SUBMIT"
+                                                                    }
+                                                                ],
+                                                    "isStateUpdatable":  true,
+                                                    "isTerminateState":  false
+                                                },
+                                                {
+                                                    "isStartState":  false,
+                                                    "docUploadRequired":  false,
+                                                    "state":  "APPROVED",
+                                                    "sla":  null,
+                                                    "applicationStatus":  "APPROVED",
+                                                    "actions":  [
+
+                                                                ],
+                                                    "isStateUpdatable":  false,
+                                                    "isTerminateState":  true
+                                                }
+                                            ],
+                                 "business":  "asset-services",
+                                 "businessService":  "asset-create",
+                                 "businessServiceSla":  null
+                             }
+                         ]
+}

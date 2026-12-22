@@ -1,0 +1,28 @@
+{
+    "RequestInfo": {
+        "apiId": "Rainmaker",
+        "authToken": "eceb5456-e376-4fe0-9598-b710bfb741d6",
+        "userInfo": {
+            "id": 194,
+            "uuid": "a9c4c021-f97b-49d2-8339-969ca2c376f8",
+            "userName": "BimalAAI2",
+            "name": "BimalAAITow",
+            "mobileNumber": "9912722222",
+            "emailId": "BimalAAITow^@gmail.com",
+            "locale": null,
+            "type": "EMPLOYEE",
+            "roles": [
+                {
+                    "name": "Asset Initiator Employee",
+                    "code": "ASSET_INITIATOR",
+                    "tenantId": "pg.citya"
+                }
+            ],
+            "active": true,
+            "tenantId": "pg.citya",
+            "permanentCity": null
+        },
+        "msgId": "1732600268762|en_IN",
+        "plainAccessRequest": {}
+    }
+}

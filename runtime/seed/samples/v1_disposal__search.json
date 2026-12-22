@@ -1,0 +1,40 @@
+{
+    "searchCriteria": {
+        "tenantId": "pg.citya",
+        "assetId": "292c3bd8-4060-4efa-9f0d-d1fc81926625",
+        "assetDisposalStatus": "DISPOSED",
+        "offset": 0,
+        "limit": 10
+    },
+    "RequestInfo": {
+        "apiId": "Rainmaker",
+        "authToken": "54552937-0eb8-4cec-910a-182918416f7f",
+        "userInfo": {
+            "id": 909,
+            "uuid": "491381fb-858c-4582-a8cd-24ea08394bb8",
+            "userName": "ASSET_APPROVER",
+            "name": "Asset Approver",
+            "mobileNumber": "8448489439",
+            "emailId": null,
+            "locale": null,
+            "type": "EMPLOYEE",
+            "roles": [
+                {
+                    "name": "Asset Approver",
+                    "code": "ASSET_APPROVER",
+                    "tenantId": "pg.citya"
+                },
+                {
+                    "name": "Asset Allocator",
+                    "code": "ASSET_ALLOCATOR",
+                    "tenantId": "pg.citya"
+                }
+            ],
+            "active": true,
+            "tenantId": "pg.citya",
+            "permanentCity": null
+        },
+        "msgId": "1757656020981|en_IN",
+        "plainAccessRequest": {}
+    }
+}

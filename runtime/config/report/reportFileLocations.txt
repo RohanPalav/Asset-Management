@@ -1,0 +1,1 @@
+rainmaker-asset=file:///D:/SAAVI/Asset Management/runtime/config/report/rainmaker-asset-reports.yml
