@@ -11,3 +11,4 @@ upyog-mdms-data/
 *.out.log
 *.err.log
 upyog-configs/
+__pycache__/
