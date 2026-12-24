@@ -2,8 +2,12 @@
 $root='D:\SAAVI\Asset Management'; $rt="$root\runtime"; $l="$root\logs"
 Set-Location $rt; docker compose up -d
 Start-Sleep 15
-& "$rt\start-services.ps1" -Only mdms,persister,idgen,enc,accesscontrol,localization,filestore,location,user,hrms,report,searcher,inbox,mdms-v2 | Out-Null
+& "$rt\start-services.ps1" -Only mdms,persister,idgen,enc,accesscontrol,localization,filestore,location,user,report,searcher,mdms-v2 | Out-Null
 & "$rt\start-services.ps1" -Only workflow,asset,calculator | Out-Null
+# hrms and inbox look up a user while booting and exit if egov-user is not listening yet, so wait for it first
+$w=0; while(-not (Get-NetTCPConnection -State Listen -LocalPort 8081 -ErrorAction SilentlyContinue) -and $w -lt 300){ Start-Sleep 5; $w+=5 }
+if($w -ge 300){ Write-Warning 'egov-user not listening after 5 min (see logs\user.out.log); hrms and inbox will likely fail' }
+& "$rt\start-services.ps1" -Only hrms,inbox | Out-Null
 # gateway stand-in (with access-control check) and the original UPYOG UI on 3001
 $env:GW_RBAC='1'
 $g=Start-Process node -ArgumentList "`"$rt\gateway\gateway.js`"" -WorkingDirectory $l -RedirectStandardOutput "$l\gateway.out.log" -RedirectStandardError "$l\gateway.err.log" -PassThru -WindowStyle Hidden; $g.Id | Set-Content "$l\gateway.pid"; Remove-Item Env:GW_RBAC
