@@ -1,5 +1,8 @@
 # Starts the whole Asset stack in dependency order. Run from any folder. Pet stack must stay stopped (RAM).
 $root='D:\SAAVI\Asset Management'; $rt="$root\runtime"; $l="$root\logs"
+# Pet Registration containers use the same ports; Docker can restart them on its own. Refuse to start while they run.
+$pet=@(docker ps --filter name=upyog-pet --format '{{.Names}}')
+if($pet.Count){ Write-Warning "$($pet.Count) Pet Registration containers are running and would block Asset ports. Stop them first:  docker stop `$(docker ps -q --filter name=upyog-pet)"; return }
 Set-Location $rt; docker compose up -d
 Start-Sleep 15
 & "$rt\start-services.ps1" -Only mdms,persister,idgen,enc,accesscontrol,localization,filestore,location,user,report,searcher,mdms-v2 | Out-Null
